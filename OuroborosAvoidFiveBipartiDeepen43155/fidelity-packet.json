@@ -1,0 +1,280 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "OuroborosAvoidFiveBipartiDeepen43155.SUnitFiniteness",
+      "type": "Prop",
+      "value": "∀ (S : Finset ℕ) (n : ℕ) (a : Fin n → ℚ),\n  (∀ (i : Fin n), a i ≠ 0) →\n    {u : Fin n → ℚ |\n        (∀ (i : Fin n), u i ≠ 0 ∧ ∀ (p : ℕ), Nat.Prime p → p ∣ (u i).num.natAbs ∨ p ∣ (u i).den → p ∈ S) ∧\n          ∑ i : Fin n, a i * u i = 1 ∧ ∀ (I : Finset (Fin n)), I.Nonempty → ∑ i ∈ I, a i * u i ≠ 0}.Finite"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℚ",
+        "Nat.cast : ℕ → ℝ",
+        "Rat.cast : ℚ → ℝ"
+      ],
+      "kind": "def",
+      "name": "OuroborosAvoidFiveBipartiDeepen43155.SchlickeweiSubspace",
+      "type": "Prop",
+      "value": "∀ (S : Finset ℕ),\n  (∀ p ∈ S, Nat.Prime p) →\n    ∀ (m : ℕ),\n      2 ≤ m →\n        ∀ (L₀ : Fin m → Fin m → ℚ) (L : ℕ → Fin m → Fin m → ℚ),\n          LinearIndependent ℚ L₀ →\n            (∀ p ∈ S, LinearIndependent ℚ (L p)) →\n              ∀ (ε : ℝ),\n                0 < ε →\n                  ∃ (T : Finset (Submodule ℚ (Fin m → ℚ))),\n                    (∀ U ∈ T, U ≠ ⊤) ∧\n                      ∀ (x : Fin m → ℤ),\n                        x ≠ 0 →\n                          (∏ i : Fin m, |↑(∑ j : Fin m, L₀ i j * ↑(x j))|) *\n                                ∏ p ∈ S, ∏ i : Fin m, ↑(padicNorm p (∑ j : Fin m, L p i j * ↑(x j))) ≤\n                              ↑(Finset.univ.sup fun (j : Fin m) => (x j).natAbs) ^ (-ε) →\n                            ∃ U ∈ T, (fun (j : Fin m) => ↑(x j)) ∈ U",
+      "value_typed": "∀ (S : Finset ℕ),\n  (∀ p ∈ S, Nat.Prime p) →\n    ∀ (m : ℕ),\n      2 ≤ m →\n        ∀ (L₀ : Fin m → Fin m → ℚ) (L : ℕ → Fin m → Fin m → ℚ),\n          LinearIndependent ℚ L₀ →\n            (∀ p ∈ S, LinearIndependent ℚ (L p)) →\n              ∀ (ε : ℝ),\n                0 < ε →\n                  ∃ (T : Finset (Submodule ℚ (Fin m → ℚ))),\n                    (∀ U ∈ T, U ≠ ⊤) ∧\n                      ∀ (x : Fin m → ℤ),\n                        x ≠ 0 →\n                          (∏ i : Fin m, |(↑(∑ j : Fin m, L₀ i j * (↑(x j) : ℚ)) : ℝ)|) *\n                                ∏ p ∈ S, ∏ i : Fin m, (↑(padicNorm p (∑ j : Fin m, L p i j * (↑(x j) : ℚ))) : ℝ) ≤\n                              (↑(Finset.univ.sup fun (j : Fin m) => (x j).natAbs) : ℝ) ^ (-ε) →\n                            ∃ U ∈ T, (fun (j : Fin m) => (↑(x j) : ℚ)) ∈ U"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "src",
+              "type": "E → V"
+            },
+            {
+              "binder": "explicit",
+              "name": "tgt",
+              "type": "E → V"
+            },
+            {
+              "binder": "explicit",
+              "name": "slope",
+              "type": "E → ℚ"
+            },
+            {
+              "binder": "explicit",
+              "name": "slope_pos",
+              "type": "∀ (e : E), 0 < slope e"
+            }
+          ],
+          "name": "OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.mk",
+          "type": "{V : Type u} →\n  {E : Type v} →\n    (E → V) → (E → V) → (slope : E → ℚ) → (∀ (e : E), 0 < slope e) → OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "src",
+          "projection": "OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.src",
+          "type": "E → V"
+        },
+        {
+          "binder": "explicit",
+          "name": "tgt",
+          "projection": "OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.tgt",
+          "type": "E → V"
+        },
+        {
+          "binder": "explicit",
+          "name": "slope",
+          "projection": "OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.slope",
+          "type": "E → ℚ"
+        },
+        {
+          "binder": "explicit",
+          "name": "slope_pos",
+          "projection": "OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.slope_pos",
+          "type": "∀ (e : E), 0 < slope e"
+        }
+      ],
+      "kind": "structure",
+      "name": "OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph",
+      "type": "Type u → Type v → Type (max u v)"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℚ"
+      ],
+      "kind": "def",
+      "name": "OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.CondI",
+      "type": "{V : Type u} → {E : Type v} → OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E → Prop",
+      "value": "fun {V : Type u} {E : Type v} (G : OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E) =>\n  ¬∃ (w : V) (S : Multiset (List E)),\n      S ≠ 0 ∧\n        (∀ C ∈ S, G.IsSimpleCycle C ∧ ∀ e ∈ C, G.Reach w (G.src e) ∧ G.Reach (G.src e) w) ∧\n          ∃ (z : ℤ), (Multiset.map (fun (C : List E) => (List.map G.slope C).prod) S).prod = ↑z",
+      "value_typed": "fun {V : Type u} {E : Type v} (G : OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E) =>\n  ¬∃ (w : V) (S : Multiset (List E)),\n      S ≠ 0 ∧\n        (∀ C ∈ S, G.IsSimpleCycle C ∧ ∀ e ∈ C, G.Reach w (G.src e) ∧ G.Reach (G.src e) w) ∧\n          ∃ (z : ℤ), (Multiset.map (fun (C : List E) => (List.map G.slope C).prod) S).prod = (↑z : ℚ)"
+    },
+    {
+      "kind": "def",
+      "name": "OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.CondII",
+      "type": "{V : Type u} → {E : Type v} → [DecidableEq E] → OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E → Prop",
+      "value": "fun {V : Type u} {E : Type v} [DecidableEq E] (G : OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E) =>\n  ∀ (b : E → ℚ) (A B η : ℝ), 0 < A → 1 ≤ B → 0 < η → η ≤ 1 → G.CondIIAt b A B η"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ",
+        "Rat.cast : ℚ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ",
+            "Rat.cast : ℚ → ℝ"
+          ],
+          "name": "OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.CondIIAt.eq_1",
+          "statement": "∀ {V : Type u} {E : Type v} [inst : DecidableEq E] (G : OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E) (b : E → ℚ) (A B η : ℝ), G.CondIIAt b A B η = ∃ (K : ℕ) (n₀ : ℕ), 2 ≤ K ∧ 1 ≤ n₀ ∧ ∀ (n : ℕ), n₀ ≤ n → ∀ (W : List E) (x : ℕ → ℚ), W.length = K * n → G.IsWalk W → G.States b W x → |(↑(x 0) : ℝ)| ≤ 2 ^ (B * (↑n : ℝ)) → (∀ i ≤ K * n, 2 ^ (η * (↑n : ℝ)) ≤ |(↑(x i) : ℝ)| ∧ (↑(x i).den : ℝ) ≤ 2 ^ (B * (↑n : ℝ))) → A * (↑n : ℝ) < (↑(OuroborosAvoidFiveBipartiDeepen43155.factorCount W n) : ℝ)"
+        }
+      ],
+      "kind": "def",
+      "name": "OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.CondIIAt",
+      "type": "{V : Type u} →\n  {E : Type v} → [DecidableEq E] → OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E → (E → ℚ) → ℝ → ℝ → ℝ → Prop",
+      "value": "fun {V : Type u} {E : Type v} [DecidableEq E] (G : OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E) (b : E → ℚ)\n    (A B η : ℝ) =>\n  ∃ (K : ℕ) (n₀ : ℕ),\n    2 ≤ K ∧\n      1 ≤ n₀ ∧\n        ∀ (n : ℕ),\n          n₀ ≤ n →\n            ∀ (W : List E) (x : ℕ → ℚ),\n              W.length = K * n →\n                G.IsWalk W →\n                  G.States b W x →\n                    |↑(x 0)| ≤ 2 ^ (B * ↑n) →\n                      (∀ i ≤ K * n, 2 ^ (η * ↑n) ≤ |↑(x i)| ∧ ↑(x i).den ≤ 2 ^ (B * ↑n)) →\n                        A * ↑n < ↑(OuroborosAvoidFiveBipartiDeepen43155.factorCount W n)",
+      "value_typed": "fun {V : Type u} {E : Type v} [DecidableEq E] (G : OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E) (b : E → ℚ)\n    (A B η : ℝ) =>\n  ∃ (K : ℕ) (n₀ : ℕ),\n    2 ≤ K ∧\n      1 ≤ n₀ ∧\n        ∀ (n : ℕ),\n          n₀ ≤ n →\n            ∀ (W : List E) (x : ℕ → ℚ),\n              W.length = K * n →\n                G.IsWalk W →\n                  G.States b W x →\n                    |(↑(x 0) : ℝ)| ≤ 2 ^ (B * (↑n : ℝ)) →\n                      (∀ i ≤ K * n, 2 ^ (η * (↑n : ℝ)) ≤ |(↑(x i) : ℝ)| ∧ (↑(x i).den : ℝ) ≤ 2 ^ (B * (↑n : ℝ))) →\n                        A * (↑n : ℝ) < (↑(OuroborosAvoidFiveBipartiDeepen43155.factorCount W n) : ℝ)"
+    },
+    {
+      "kind": "def",
+      "name": "OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.IsSimpleCycle",
+      "type": "{V : Type u} → {E : Type v} → OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E → List E → Prop",
+      "value": "fun {V : Type u} {E : Type v} (G : OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E) (C : List E) =>\n  C ≠ [] ∧ G.IsWalk C ∧ (List.map G.src C).Nodup ∧ Option.map G.tgt C.getLast? = Option.map G.src C.head?"
+    },
+    {
+      "kind": "def",
+      "name": "OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.IsWalk",
+      "type": "{V : Type u} → {E : Type v} → OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E → List E → Prop",
+      "value": "fun {V : Type u} {E : Type v} (G : OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E) (W : List E) =>\n  List.IsChain (fun (e f : E) => G.tgt e = G.src f) W"
+    },
+    {
+      "kind": "def",
+      "name": "OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.Reach",
+      "type": "{V : Type u} → {E : Type v} → OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E → V → V → Prop",
+      "value": "fun {V : Type u} {E : Type v} (G : OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E) (x y : V) =>\n  Relation.ReflTransGen (fun (a c : V) => ∃ (e : E), G.src e = a ∧ G.tgt e = c) x y"
+    },
+    {
+      "kind": "def",
+      "name": "OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.States",
+      "type": "{V : Type u} → {E : Type v} → OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E → (E → ℚ) → List E → (ℕ → ℚ) → Prop",
+      "value": "fun {V : Type u} {E : Type v} (G : OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E) (b : E → ℚ) (W : List E)\n    (x : ℕ → ℚ) =>\n  ∀ (i : ℕ) (h : i < W.length), x (i + 1) = G.slope W[i] * x i + b W[i]"
+    },
+    {
+      "kind": "def",
+      "name": "OuroborosAvoidFiveBipartiDeepen43155.factorCount",
+      "type": "{E : Type v} → [DecidableEq E] → List E → ℕ → ℕ",
+      "value": "fun {E : Type v} [DecidableEq E] (W : List E) (n : ℕ) =>\n  (Finset.image (fun (i : ℕ) => List.take n (List.drop i W)) (Finset.range (W.length + 1 - n))).card"
+    },
+    {
+      "kind": "def",
+      "name": "OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap",
+      "type": "ℕ → ℕ → ℕ",
+      "value": "fun (b x : ℕ) => if x % 2 = 0 then x / 2 else (x % b * x + 1) / 2"
+    },
+    {
+      "kind": "def",
+      "name": "OuroborosAvoidFiveBipartiDeepen43155.parityComplexity",
+      "type": "ℕ → ℕ → ℕ → ℕ",
+      "value": "fun (b x₀ n : ℕ) =>\n  (Set.range fun (t : ℕ) (i : Fin n) => (OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap b)^[t + ↑i] x₀ % 2).ncard",
+      "value_typed": "fun (b x₀ n : ℕ) =>\n  (Set.range fun (t : ℕ) (i : Fin n) =>\n      (OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap b)^[t + (↑i : ℕ)] x₀ % 2).ncard"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "OuroborosAvoidFiveBipartiDeepen43155.SchlickeweiSubspace",
+      "details": [
+        "Finset.sup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "OuroborosAvoidFiveBipartiDeepen43155.factorCount",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "OuroborosAvoidFiveBipartiDeepen43155.parityComplexity",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "OuroborosAvoidFiveBipartiDeepen43155.parityComplexity",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "OuroborosAvoidFiveBipartiDeepen43155.theoremB",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "OuroborosAvoidFiveBipartiDeepen43155.theoremB",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "OuroborosAvoidFiveBipartiDeepen43155.theoremB_decimal",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ",
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "OuroborosAvoidFiveBipartiDeepen43155.theoremA",
+      "statement": "OuroborosAvoidFiveBipartiDeepen43155.SUnitFiniteness → OuroborosAvoidFiveBipartiDeepen43155.SchlickeweiSubspace → ∀ {V : Type u} {E : Type v} [Fintype V] [Fintype E] [inst : DecidableEq E] (G : OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E), (G.CondI ↔ G.CondII) ∧ (¬G.CondI → ∃ (A : ℝ) (B : ℝ), 1 ≤ A ∧ 1 ≤ B ∧ (∀ (K n : ℕ), 2 ≤ K → K ≤ n → ∃ (W : List E) (x : ℕ → ℕ), W.length = K * n ∧ G.IsWalk W ∧ (G.States (fun (x : E) => 0) W fun (i : ℕ) => ↑(x i)) ∧ ↑(x 0) ≤ 2 ^ (B * ↑n) ∧ (∀ i ≤ K * n, 2 ^ n ≤ x i) ∧ ↑(OuroborosAvoidFiveBipartiDeepen43155.factorCount W n) ≤ A * ↑n) ∧ ¬G.CondIIAt (fun (x : E) => 0) A B 1)",
+      "statement_sha256": "12749a809b9a057f7af236b1d8ac96f7711e09e09762abc392ba1912ce56a6a8",
+      "statement_typed": "OuroborosAvoidFiveBipartiDeepen43155.SUnitFiniteness → OuroborosAvoidFiveBipartiDeepen43155.SchlickeweiSubspace → ∀ {V : Type u} {E : Type v} [Fintype V] [Fintype E] [inst : DecidableEq E] (G : OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E), (G.CondI ↔ G.CondII) ∧ (¬G.CondI → ∃ (A : ℝ) (B : ℝ), 1 ≤ A ∧ 1 ≤ B ∧ (∀ (K n : ℕ), 2 ≤ K → K ≤ n → ∃ (W : List E) (x : ℕ → ℕ), W.length = K * n ∧ G.IsWalk W ∧ (G.States (fun (x : E) => 0) W fun (i : ℕ) => (↑(x i) : ℚ)) ∧ (↑(x 0) : ℝ) ≤ 2 ^ (B * (↑n : ℝ)) ∧ (∀ i ≤ K * n, 2 ^ n ≤ x i) ∧ (↑(OuroborosAvoidFiveBipartiDeepen43155.factorCount W n) : ℝ) ≤ A * (↑n : ℝ)) ∧ ¬G.CondIIAt (fun (x : E) => 0) A B 1)"
+    },
+    {
+      "name": "OuroborosAvoidFiveBipartiDeepen43155.theoremA_a",
+      "statement": "OuroborosAvoidFiveBipartiDeepen43155.SUnitFiniteness → OuroborosAvoidFiveBipartiDeepen43155.SchlickeweiSubspace → ∀ {V : Type u} {E : Type v} [Fintype V] [Fintype E] [inst : DecidableEq E] (G : OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E), G.CondI → G.CondII",
+      "statement_sha256": "2feac38b3d503d95998adb36a8e4520af891697d2e25b5e397973cc3d8482974"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ",
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "OuroborosAvoidFiveBipartiDeepen43155.theoremA_b",
+      "statement": "∀ {V : Type u} {E : Type v} [Fintype V] [Fintype E] [inst : DecidableEq E] (G : OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E), ¬G.CondI → ∃ (A : ℝ) (B : ℝ), 1 ≤ A ∧ 1 ≤ B ∧ (∀ (K n : ℕ), 2 ≤ K → K ≤ n → ∃ (W : List E) (x : ℕ → ℕ), W.length = K * n ∧ G.IsWalk W ∧ (G.States (fun (x : E) => 0) W fun (i : ℕ) => ↑(x i)) ∧ ↑(x 0) ≤ 2 ^ (B * ↑n) ∧ (∀ i ≤ K * n, 2 ^ n ≤ x i) ∧ ↑(OuroborosAvoidFiveBipartiDeepen43155.factorCount W n) ≤ A * ↑n) ∧ ¬G.CondIIAt (fun (x : E) => 0) A B 1",
+      "statement_sha256": "5bff5213a5bb459d7fefa83d9815e75c007c5abd4dacda61b04c109ecb4bceaa",
+      "statement_typed": "∀ {V : Type u} {E : Type v} [Fintype V] [Fintype E] [inst : DecidableEq E] (G : OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E), ¬G.CondI → ∃ (A : ℝ) (B : ℝ), 1 ≤ A ∧ 1 ≤ B ∧ (∀ (K n : ℕ), 2 ≤ K → K ≤ n → ∃ (W : List E) (x : ℕ → ℕ), W.length = K * n ∧ G.IsWalk W ∧ (G.States (fun (x : E) => 0) W fun (i : ℕ) => (↑(x i) : ℚ)) ∧ (↑(x 0) : ℝ) ≤ 2 ^ (B * (↑n : ℝ)) ∧ (∀ i ≤ K * n, 2 ^ n ≤ x i) ∧ (↑(OuroborosAvoidFiveBipartiDeepen43155.factorCount W n) : ℝ) ≤ A * (↑n : ℝ)) ∧ ¬G.CondIIAt (fun (x : E) => 0) A B 1"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "OuroborosAvoidFiveBipartiDeepen43155.theoremB",
+      "statement": "OuroborosAvoidFiveBipartiDeepen43155.SUnitFiniteness → OuroborosAvoidFiveBipartiDeepen43155.SchlickeweiSubspace → ∀ (b x₀ : ℕ), b % 4 = 2 → 0 < x₀ → (∃ (t : ℕ) (t' : ℕ), t < t' ∧ (OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap b)^[t] x₀ = (OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap b)^[t'] x₀) ∨ Filter.Tendsto (fun (n : ℕ) => ↑(OuroborosAvoidFiveBipartiDeepen43155.parityComplexity b x₀ n) / ↑n) Filter.atTop Filter.atTop",
+      "statement_sha256": "1a934b921f3a2c77a363995bf945b3d6c1c037a6cdad5a5c13291f483f012296",
+      "statement_typed": "OuroborosAvoidFiveBipartiDeepen43155.SUnitFiniteness → OuroborosAvoidFiveBipartiDeepen43155.SchlickeweiSubspace → ∀ (b x₀ : ℕ), b % 4 = 2 → 0 < x₀ → (∃ (t : ℕ) (t' : ℕ), t < t' ∧ (OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap b)^[t] x₀ = (OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap b)^[t'] x₀) ∨ Filter.Tendsto (fun (n : ℕ) => (↑(OuroborosAvoidFiveBipartiDeepen43155.parityComplexity b x₀ n) : ℝ) / (↑n : ℝ)) Filter.atTop Filter.atTop"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "OuroborosAvoidFiveBipartiDeepen43155.theoremB_decimal",
+      "statement": "OuroborosAvoidFiveBipartiDeepen43155.SUnitFiniteness → OuroborosAvoidFiveBipartiDeepen43155.SchlickeweiSubspace → ∀ (x₀ : ℕ), 0 < x₀ → (∃ (t : ℕ) (t' : ℕ), t < t' ∧ (OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap 10)^[t] x₀ = (OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap 10)^[t'] x₀) ∨ Filter.Tendsto (fun (n : ℕ) => ↑(OuroborosAvoidFiveBipartiDeepen43155.parityComplexity 10 x₀ n) / ↑n) Filter.atTop Filter.atTop",
+      "statement_sha256": "a7be77bf609b1c8207d91f09ab996f1c03bbb188688dbfb120845d585dbe08de",
+      "statement_typed": "OuroborosAvoidFiveBipartiDeepen43155.SUnitFiniteness → OuroborosAvoidFiveBipartiDeepen43155.SchlickeweiSubspace → ∀ (x₀ : ℕ), 0 < x₀ → (∃ (t : ℕ) (t' : ℕ), t < t' ∧ (OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap 10)^[t] x₀ = (OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap 10)^[t'] x₀) ∨ Filter.Tendsto (fun (n : ℕ) => (↑(OuroborosAvoidFiveBipartiDeepen43155.parityComplexity 10 x₀ n) : ℝ) / (↑n : ℝ)) Filter.atTop Filter.atTop"
+    }
+  ]
+}

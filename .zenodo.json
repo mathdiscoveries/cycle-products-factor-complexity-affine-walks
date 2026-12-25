@@ -1,0 +1,85 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Integer cycle products decide superlinear factor complexity of affine walks on graphs with rational slopes",
+  "description": "Let G be a finite directed multigraph whose edges carry positive rational slopes. Condition (I) says that no strongly connected component contains a nonempty multiset of simple cycles whose product of slopes is an integer. Condition (II) asks, for all rational translations, A>0, B>=1, 0<eta<=1, for some integer K>=2 such that for all large n every length-Kn walk with affine states |x_0|<=2^(Bn), |x_i|>=2^(eta*n), den(x_i)<=2^(Bn) has more than An distinct length-n factors. Theorem A states that (I) and (II) are equivalent. If (I) fails, explicit walks with integer states have at most An factors. Theorem B: for integers b>=2, b=2 mod 4, including 10, every positive integer orbit of the last-digit map T_b is eventually periodic or has parity complexity P(n) with P(n)/n -> infinity. Lean proves 5 of 5 compared statements. The direction from (I) to (II), and with it Theorem B, assumes two published theorems that Mathlib lacks: the finiteness theorem for S-unit equations and Schlickewei's p-adic Subspace Theorem. The other direction assumes neither. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/cycle-products-factor-complexity-affine-walks",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "factor complexity",
+    "combinatorics on words",
+    "affine maps",
+    "S-unit equations",
+    "Subspace Theorem",
+    "Collatz-type maps",
+    "math.NT",
+    "math.CO",
+    "math.DS",
+    "MSC 2020: 11D61",
+    "MSC 2020: 68R15",
+    "MSC 2020: 11J87",
+    "MSC 2020: 37B10"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/cycle-products-factor-complexity-affine-walks",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:math/0409604",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:0907.2098",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "https://zbmath.org/2717805",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:2607.11648",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2609.19007",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2610.30937",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2305.03096",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "https://rstation.ai/problems/collatz/papers/173",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://annals.math.princeton.edu/wp-content/uploads/annals-v165-n2-p04.pdf",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}

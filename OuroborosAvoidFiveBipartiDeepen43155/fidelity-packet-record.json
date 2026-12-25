@@ -1,0 +1,103 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "2ea08a18e82508253fed3ff3603cafb363230eede622458e610ffcfd3bdfb10d",
+    "lake-manifest.json": "bb5fb6fb049f16fa83165ea64a525404b434118ee11281af8267936c822c9cf1",
+    "lakefile.toml": "9780ad40323c604c09e5ef1d63ccc8523b4834c5671a4bee23a02a15d84eb8d8",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "06991cd48a86cad34879f0b3704ee376107de5ff7543d315a3560a4496f86abf",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "OuroborosAvoidFiveBipartiDeepen43155.SchlickeweiSubspace",
+        "details": [
+          "Finset.sup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "OuroborosAvoidFiveBipartiDeepen43155.factorCount",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "OuroborosAvoidFiveBipartiDeepen43155.parityComplexity",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "OuroborosAvoidFiveBipartiDeepen43155.parityComplexity",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "OuroborosAvoidFiveBipartiDeepen43155.theoremB",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "OuroborosAvoidFiveBipartiDeepen43155.theoremB",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "OuroborosAvoidFiveBipartiDeepen43155.theoremB_decimal",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      }
+    ],
+    "nonvacuity": {
+      "OuroborosAvoidFiveBipartiDeepen43155.theoremA": "∃ (_ : OuroborosAvoidFiveBipartiDeepen43155.SUnitFiniteness) (_ : OuroborosAvoidFiveBipartiDeepen43155.SchlickeweiSubspace) (V : Type u) (E : Type v) (inst : Fintype V) (inst : Fintype E) (inst : DecidableEq E) (G : OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E), True",
+      "OuroborosAvoidFiveBipartiDeepen43155.theoremA_a": "∃ (_ : OuroborosAvoidFiveBipartiDeepen43155.SUnitFiniteness) (_ : OuroborosAvoidFiveBipartiDeepen43155.SchlickeweiSubspace) (V : Type u) (E : Type v) (inst : Fintype V) (inst : Fintype E) (inst : DecidableEq E) (G : OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E) (_ : G.CondI) (b : E → ℚ) (A : ℝ) (B : ℝ) (η : ℝ) (_ : 0 < A) (_ : 1 ≤ B) (_ : 0 < η) (_ : η ≤ 1), True",
+      "OuroborosAvoidFiveBipartiDeepen43155.theoremA_b": "∃ (V : Type u) (E : Type v) (inst : Fintype V) (inst : Fintype E) (inst : DecidableEq E) (G : OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph V E) (_ : ¬G.CondI), True",
+      "OuroborosAvoidFiveBipartiDeepen43155.theoremB": "∃ (_ : OuroborosAvoidFiveBipartiDeepen43155.SUnitFiniteness) (_ : OuroborosAvoidFiveBipartiDeepen43155.SchlickeweiSubspace) (b : ℕ) (x₀ : ℕ) (_ : b % 4 = 2) (_ : 0 < x₀), True",
+      "OuroborosAvoidFiveBipartiDeepen43155.theoremB_decimal": "∃ (_ : OuroborosAvoidFiveBipartiDeepen43155.SUnitFiniteness) (_ : OuroborosAvoidFiveBipartiDeepen43155.SchlickeweiSubspace) (x₀ : ℕ) (_ : 0 < x₀), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "OuroborosAvoidFiveBipartiDeepen43155.theoremA": "12749a809b9a057f7af236b1d8ac96f7711e09e09762abc392ba1912ce56a6a8",
+      "OuroborosAvoidFiveBipartiDeepen43155.theoremA_a": "2feac38b3d503d95998adb36a8e4520af891697d2e25b5e397973cc3d8482974",
+      "OuroborosAvoidFiveBipartiDeepen43155.theoremA_b": "5bff5213a5bb459d7fefa83d9815e75c007c5abd4dacda61b04c109ecb4bceaa",
+      "OuroborosAvoidFiveBipartiDeepen43155.theoremB": "1a934b921f3a2c77a363995bf945b3d6c1c037a6cdad5a5c13291f483f012296",
+      "OuroborosAvoidFiveBipartiDeepen43155.theoremB_decimal": "a7be77bf609b1c8207d91f09ab996f1c03bbb188688dbfb120845d585dbe08de"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "OuroborosAvoidFiveBipartiDeepen43155"
+}

@@ -1,0 +1,214 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Integer cycle products decide superlinear factor complexity of affine walks on graphs with rational slopes"
+  description: "Let G be a finite directed multigraph whose edges carry positive rational slopes. Condition (I) says that no strongly connected component contains a nonempty multiset of simple cycles whose product of slopes is an integer. Condition (II) asks, for all rational translations, A>0, B>=1, 0<eta<=1, for some integer K>=2 such that for all large n every length-Kn walk with affine states |x_0|<=2^(Bn), |x_i|>=2^(eta*n), den(x_i)<=2^(Bn) has more than An distinct length-n factors. Theorem A states that (I) and (II) are equivalent. If (I) fails, explicit walks with integer states have at most An factors. Theorem B: for integers b>=2, b=2 mod 4, including 10, every positive integer orbit of the last-digit map T_b is eventually periodic or has parity complexity P(n) with P(n)/n -> infinity. Lean proves 5 of 5 compared statements. The direction from (I) to (II), and with it Theorem B, assumes two published theorems that Mathlib lacks: the finiteness theorem for S-unit equations and Schlickewei's p-adic Subspace Theorem. The other direction assumes neither. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/cycle-products-factor-complexity-affine-walks"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.NT", "math.CO", "math.DS"]
+  msc2020: ["11D61", "68R15", "11J87", "37B10"]
+
+sources:
+  - title: "Integer cycle products decide superlinear factor complexity of affine walks on graphs with rational slopes"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/cycle-products-factor-complexity-affine-walks"
+    type: original-proof
+    location: "Companion page"
+    relationship: other
+    author_endorsement: participated
+    note: "Companion page of this package. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Linear equations in variables which lie in a multiplicative group"
+    authors:
+      - "Jan-Hendrik Evertse"
+      - "Hans Peter Schlickewei"
+      - "Wolfgang M. Schmidt"
+    id: "https://arxiv.org/abs/math/0409604"
+    type: paper
+    location: "Theorem 1.1; Annals of Mathematics 155 (2002), 807-836"
+    relationship: background
+    author_endorsement: n/a
+    note: "The finiteness of nondegenerate solutions of a linear equation in a group of finite rank. The case of S-units of the rationals is the hypothesis SUnitFiniteness."
+  - title: "On sums of S-units and linear recurrences"
+    authors:
+      - "Jan-Hendrik Evertse"
+    type: paper
+    location: "Compositio Mathematica 53 (1984), 225-244"
+    relationship: background
+    author_endorsement: n/a
+    note: "The finiteness theorem for nondegenerate S-unit equations over number fields. The package states its case for the rationals as SUnitFiniteness. Cited from the written proof; not read."
+  - title: "The growth conditions for recurrence sequences"
+    authors:
+      - "Alfred J. van der Poorten"
+      - "Hans Peter Schlickewei"
+    type: other
+    location: "Macquarie University Mathematics Report 82-0041 (1982)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Proves the same finiteness theorem independently of Evertse. Cited from the written proof; not read."
+  - title: "The many faces of the Subspace Theorem (after Adamczewski, Bugeaud, Corvaja, Zannier...)"
+    authors:
+      - "Yuri F. Bilu"
+    id: "https://arxiv.org/abs/0907.2098"
+    type: paper
+    location: "Theorems 2.3 and 2.5; Séminaire Bourbaki, Exposé 967, Astérisque 317 (2008), 1-38"
+    relationship: background
+    author_endorsement: n/a
+    note: "States Schlickewei's p-adic Subspace Theorem. Its form for rational linear forms and integer vectors is the hypothesis SchlickeweiSubspace."
+  - title: "The p-adic Thue-Siegel-Roth-Schmidt theorem"
+    authors:
+      - "Hans Peter Schlickewei"
+    type: paper
+    location: "Archiv der Mathematik 29 (1977), 267-270"
+    relationship: background
+    author_endorsement: n/a
+    note: "The p-adic Subspace Theorem. The package states its form for rational linear forms and integer vectors as SchlickeweiSubspace. Cited from Bilu's survey; not read."
+  - title: "Heights in Diophantine Geometry"
+    authors:
+      - "Enrico Bombieri"
+      - "Walter Gubler"
+    type: book
+    location: "Chapter 7; Cambridge University Press (2006)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Contains a proof of the Subspace Theorem with finitely many places. Cited from the written proof; not read."
+  - title: "Uniqueness theorems for periodic functions"
+    authors:
+      - "N. J. Fine"
+      - "H. S. Wilf"
+    type: paper
+    location: "Proceedings of the American Mathematical Society 16 (1965), 109-114"
+    relationship: background
+    author_endorsement: n/a
+    note: "Two periods of a long enough word give their greatest common divisor as a period. The package uses the form in Mathlib, moved to intervals of a word."
+  - title: "Ueber die Auflösung linearer Gleichungen mit reellen Coefficienten"
+    authors:
+      - "P. Gordan"
+    id: "https://zbmath.org/2717805"
+    type: paper
+    location: "Mathematische Annalen 6 (1873), 23-28"
+    relationship: background
+    author_endorsement: n/a
+    note: "Gordan's theorem of the alternative. The package proves the form over the rationals that it needs. Only the review at zbMATH was read."
+  - title: "Superlinear complexity of the (3/2)^n steering word"
+    authors:
+      - "Ralf Stephan"
+    id: "https://arxiv.org/abs/2607.11648"
+    type: paper
+    location: "Theorem 1.1"
+    relationship: background
+    author_endorsement: n/a
+    note: "Superlinear complexity of the word that records the rounding of successive powers of 3/2. It is an instance of Theorem A on one vertex with five loops of slope 3/2."
+  - title: "Transcendence criteria for the minimal word of the rational base 3/2"
+    authors:
+      - "Ralf Stephan"
+    id: "https://arxiv.org/abs/2609.19007"
+    type: paper
+    location: "Theorem C and Theorem 5.9"
+    relationship: background
+    author_endorsement: n/a
+    note: "Complexity of the minimal word of ceiling iteration of 3x/2, with a rationality assumption on its growth constant. Theorem A gives an unbounded ratio along this orbit without that assumption."
+  - title: "The exponent 1/4 in three complexity bounds: integer bases, continued fractions, and the (3/2)^n steering word"
+    authors:
+      - "Ralf Stephan"
+    id: "https://arxiv.org/abs/2610.30937"
+    type: paper
+    location: "Theorem 1.3"
+    relationship: background
+    author_endorsement: n/a
+    note: "Sharpens the bound for the steering word along a subsequence of lengths, for one rounded orbit."
+  - title: "The structure of low complexity subshifts"
+    authors:
+      - "Bastián Espinoza"
+    id: "https://arxiv.org/abs/2305.03096"
+    type: paper
+    location: "Theorems 1, 2 and 4"
+    relationship: background
+    author_endorsement: n/a
+    note: "Describes minimal subshifts of complexity that is not superlinear. The walks here need not be minimal and carry arithmetic data."
+  - title: "Finite descent and superlinear factor complexity in rational Collatz dynamics"
+    authors:
+      - "L. Weaver"
+    id: "https://rstation.ai/problems/collatz/papers/173"
+    type: other
+    location: "rStation Paper 173, version 1 (2026), Theorem (finite descent or local complexity) and Corollary"
+    relationship: background
+    author_endorsement: n/a
+    note: "The closest earlier result found: the case of the shortcut Collatz map, one vertex with loops of slopes 1/2 and 3/2, at one length n for each rational start."
+  - title: "On the complexity of algebraic numbers I. Expansions in integer bases"
+    authors:
+      - "Boris Adamczewski"
+      - "Yann Bugeaud"
+    id: "https://annals.math.princeton.edu/wp-content/uploads/annals-v165-n2-p04.pdf"
+    type: paper
+    location: "Theorem 1; Annals of Mathematics 165 (2007), 547-565"
+    relationship: background
+    author_endorsement: n/a
+    note: "Superlinear complexity of the digits of an irrational algebraic number, from the Subspace Theorem. The proof of Theorem A(a) also rests on the Subspace Theorem."
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "OuroborosAvoidFiveBipartiDeepen43155"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "OuroborosAvoidFiveBipartiDeepen43155/Verify.lean"
+  sanity_file: "OuroborosAvoidFiveBipartiDeepen43155/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 5
+  exact_claims: 5
+  total_claims: 5
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations: []
+
+status:
+  scope: "All 5 compared statements. Theorem A, its direction (a) and Theorem B with its decimal case assume the two published theorems SUnitFiniteness and SchlickeweiSubspace. Theorem A(b) assumes neither."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lean checks the proofs and reports the axioms of the compared statements."
+      prompting_notes: "The model wrote the statements, the proofs and the tests from the written claim and proof."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "The direction from (I) to (II) has the finiteness theorem for S-unit equations over the rationals and Schlickewei's p-adic Subspace Theorem for rational linear forms as explicit hypotheses, and so do Theorem A and Theorem B. A graph has vertex and edge types with finitely many elements, and a walk is a list of edges. The integers K and n_0 of condition (II) are not computed. The Lean proof replaces the successive extractions of the written proof by one nonprincipal ultrafilter on the natural numbers."
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: "No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "OuroborosAvoidFiveBipartiDeepen43155"
+  theorems:
+    - name: "theoremA"
+      informal: "Theorem A. Assuming the two published theorems, conditions (I) and (II) are equivalent for every finite directed multigraph with positive rational slopes, and if (I) fails the walks of part (b) exist."
+    - name: "theoremA_a"
+      informal: "Theorem A(a). Assuming the two published theorems, condition (I) implies condition (II)."
+    - name: "theoremA_b"
+      informal: "Theorem A(b). If (I) fails, there are reals A >= 1 and B >= 1 such that for all integers K >= 2 and n >= K some walk of length Kn has positive integer states for the zero translations with x_0 <= 2^(Bn), all states at least 2^n, and at most An factors of length n; so (II) fails for the zero translations, these A and B, and eta = 1."
+    - name: "theoremB"
+      informal: "Theorem B. Assuming the two published theorems, for every integer b >= 2 with b = 2 mod 4 and every positive integer x_0, the orbit of x_0 under the last-digit map T_b is eventually periodic or its parity complexity satisfies P(n)/n tending to infinity."
+    - name: "theoremB_decimal"
+      informal: "Theorem B for b = 10."

@@ -1,0 +1,969 @@
+'OuroborosAvoidFiveBipartiDeepen43155.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.theoremA_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.theoremA_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.theoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.theoremB_decimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.CompSeq.isWalk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.IsPosNat.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.IsPosNat.pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.WalkFrom.isWalk_periodicWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.exists_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.exists_slope_denom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.factorCount_periodicWord_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.few_factors_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.few_factors_of_not_condI' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.getElem_periodicWord' depends on axioms: [propext]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.isPosNat_natCast' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.isPosNat_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.length_periodicWord' depends on axioms: [propext]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.prod_range_mod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.condII_of_condI' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSInt.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSInt.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSInt.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSInt.of_den_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSInt.padicValRat_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSInt.prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSInt.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSInt.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSUnit.abs_mul_prod_padicNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSUnit.div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSUnit.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSUnit.isSInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSUnit.logb_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSUnit.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSUnit.ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSUnit.padicValRat_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSUnit.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSUnit.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSUnit.prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSUnit.zpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.abs_le_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.abs_mul_prod_padicNorm_le_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.abs_padicValRat_le_of_height_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.den_le_height' depends on axioms: [propext]
+'OuroborosAvoidFiveBipartiDeepen43155.den_le_height'' depends on axioms: [propext]
+'OuroborosAvoidFiveBipartiDeepen43155.den_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.dvd_of_eq_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.exists_int_mul_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.height_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.height_div_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.height_eq_den_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.height_intCast' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.height_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.height_inv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.height_le_of_eq_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.height_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.height_natCast' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.height_neg' depends on axioms: [propext]
+'OuroborosAvoidFiveBipartiDeepen43155.height_one' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.height_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.height_prod_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.height_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.height_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.height_zero' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.height_zpow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.inv_height_le_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.isSInt_iff_exists_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.isSInt_intCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.isSInt_natCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.isSUnit_natCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.isSUnit_of_eq_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.isSUnit_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.isSUnit_prime_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.le_of_pow_le_two_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.natAbs_num_le_height' depends on axioms: [propext]
+'OuroborosAvoidFiveBipartiDeepen43155.neg_le_padicValRat_of_den_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.neg_padicValRat_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.one_le_height' depends on axioms: [propext]
+'OuroborosAvoidFiveBipartiDeepen43155.padicNorm_le_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.padicNorm_le_pow_padicValNat_den' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.padicValRat_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.pow_natAbs_padicValRat_le_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.prod_pow_padicValNat_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.subspace_sint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.card_image_le_of_determined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.digitGraph_condI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.digitSlope_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.factorCount_orbitWalk_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.half_pos_of_mod_four' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap_mod_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.mod_eq_of_mod_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.orbit_digits_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.parityWords_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.theoremB_of_condII' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.no_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.ev_of_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.exists_dom_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.exists_mem_eventually' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.exists_rel_of_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.exists_tendsto_of_bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.li_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.li_special' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.nsU_le_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.prod_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.subspace_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.Adapted.indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.coe_mem_Rr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.coe_ne_zero_Ff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.dt_ne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.dt_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.evA_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.evK_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.exists_adapted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.exists_dt_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.exists_frac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.exists_opt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.gd_of_mem_Ff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.germ_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.germ_ne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.germ_sum_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.mem_Rr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.opt_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.rtG_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.rtG_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.span_Yv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.false_of_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.forms_contra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.formP_apply_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.formP_apply_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.li_formP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.box_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.card_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.conv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.evE_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.evE_conv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.exists_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.exists_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.mem_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.polOf_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.support_conv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.Γc_torsionFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.γexp_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.γexp_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.Gd_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.Gd_Y0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.Jf_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.ev_mon_δe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.ev_φb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.ev_ψb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.exists_bstar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.exists_ev_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.gap_of_S3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.gap_φ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.gap_ψ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.Mt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.Mt_isSUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.Mt_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.ev_Mt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.height_Mt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.height_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.mem_Kc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.monC_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.mon_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.mon_isSUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.mon_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.mon_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.mon_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.mon_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.mon_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.mon_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.mon_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.mon_zsmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.zsmul_mem_Kc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.Gd.div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.Gd.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.Gd.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.Gd.tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.Gd_evF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.Gd_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.HB.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.HB.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.HB.div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.HB.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.HB.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.HB.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.HB.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.HB_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.HB_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.HB_evF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.HB_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.HB_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.ReducedSet.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.abs_logb_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.evF_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.evF_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.evF_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.evF_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.evF_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.evF_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.evF_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.exists_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.k_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.le_two_rpow_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.le_two_rpow_mul_of_logb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.linearCombination_apply_pt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.lr_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.mon_add_fun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.one_le_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.rate_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.rate_const_of_ev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.rate_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.rate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.rate_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.rate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.rate_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.rate_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.sunit_prod_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.support_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.tendsto_k_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.tendsto_ρ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.ρ_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.ρ_eq_of_sub_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.ρ_of_mem_Kc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.exists_Np' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.exists_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.local_le_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.local_mul_sunit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.padicNorm_le_two_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.row_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Ns.δe_notMem_Kc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.abs_b_le_rdGrowth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.abs_states_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.inComp_of_run' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.one_le_rdGrowth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.slope_le_rdGrowth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.src_ne_of_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.walk_reach_src' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.walk_tgt_eq_src' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.exists_frequently_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.exists_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.exists_subseq_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.factorCount_drop_take_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.not_of_lt_rdNext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.rdNext_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.exists_compSeq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.condIIAt_edgeless' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.condII_edgeless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.condI_loopHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.factorCount_alternating' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.factorCount_alternating_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.factorCount_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.factorCount_replicate_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.isSimpleCycle_loopOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.isWalk_arrow_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.isWalk_loopOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.iterate_lastDigitMap_one' does not depend on any axioms
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.lastDigitMap_cycle' does not depend on any axioms
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.lastDigitMap_ne' does not depend on any axioms
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.loopHalf_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.not_condIIAt_loopOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.not_condII_loopOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.not_condI_loopOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.not_condI_loopsExample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.not_isSimpleCycle_arrow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.not_isSimpleCycle_loopOne_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.not_isWalk_arrow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.not_reach_arrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.not_states_loopOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.parityComplexity_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.parityComplexity_one_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.parityComplexity_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.reach_arrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.states_loopHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.theoremA_a_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.theoremA_b_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.theoremA_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.theoremB_decimal_nonvacuous' does not depend on any axioms
+'OuroborosAvoidFiveBipartiDeepen43155.Sanity.theoremB_nonvacuous' does not depend on any axioms
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.S3_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.coord_phi_psi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.numGroups_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.coord_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.coord_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.coord_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.eventually_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.system_of_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.gt_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.gt_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.nxt_le_gt_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.gt_le_bnd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.gt_succ_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.mul_le_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.runEnd_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.run_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.run_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.run_periodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.bnd_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.bnd_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.padicValRat_le_of_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.branchConst_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.branchConst_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.branchConst_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.branch_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.branch_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.branch_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.branch_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.branch_replicate_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.branch_rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.height_anchor_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.height_branchConst_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.height_invSlope_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.invSlope_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.invSlope_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.invSlope_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.invSlope_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.invSlope_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.isSInt_branchConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.isSUnit_invSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.isWalk_flatten_replicate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.S4_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.S5_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.coord_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.delta_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.one_le_β' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.tripAt_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.coord_sint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.delta_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.den_dvd_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.den_dvd_delta_x0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.height_invSlope_take' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.arc_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.card_facs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.card_marks_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.card_trMarks_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.exists_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.factorCount_eq_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.first_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.first_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.isMarked_iff_of_node_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.isMarked_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.le_nxt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.lt_of_not_isMarked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.mem_facs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.node_getElem?' depends on axioms: [propext]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.node_mem_facs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.node_ne_of_unmarked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.node_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.node_succ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.nxt_eq_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.nxt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.nxt_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.nxt_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.nxt_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.one_le_outdeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.sig_add_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.sum_outdeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.sum_sig_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.take_mem_facs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.trans_mem_facs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.trans_take' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.unmarked_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.exists_globalOK' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.exists_system_of_compSeq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.mem_primeSet_of_b' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.mem_primeSet_of_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.primeSet_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.branchConst_take_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.group_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.height_triple_Q' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.height_triple_R' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.shape_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.size_Qout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.size_R' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.branchConst_take_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.exists_int_of_den_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.invSlope_take_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.isSInt_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.shape_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.take_eq_take_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.S1_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.gt_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.length_tripList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.tripAt_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.tripAt_tauOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.PeriodOn.gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.PeriodOn.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.PeriodOn.mono' depends on axioms: [propext]
+'OuroborosAvoidFiveBipartiDeepen43155.PeriodOn.of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.PeriodOn.take_drop_add' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.PeriodOn.take_drop_add_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.PeriodOn.take_drop_rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.PeriodOn.take_eq_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.PeriodOn.take_eq_flatten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.periodOn_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.periodOn_iff_hasPeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.periodOn_of_take_eq' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.exists_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.exists_window_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.min_le_rho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.node_rho_mem_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.periodOn_rho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.rho_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.rho_lt_of_lt_runLen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.rho_lt_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.rho_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.rho_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.rho_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.rho_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.rho_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.rho_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.runEnd_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.runEnd_le_of_noRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.runEnd_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.runStart_le_runEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.runY2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.runY_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.run_noRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.run_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.height_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.height_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.height_x0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.isWalk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.one_le_k' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.x_ne_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.ScaleOK.x_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.hlog_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.pow_eq_two_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.card_gaps_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.card_image_shape_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.exists_short_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.gdat_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.iter_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.iter_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.le_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.rep_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.runC_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.runC_le_runLen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.shape_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.FG.take_drop_eq_drop_take' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.card_image_le_of_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.System.one_le_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.exists_system' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.IsSimpleCycle.walkFrom' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.IsWalk.walkFrom_cons' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.Reach.exists_walkFrom' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.WalkFrom.append' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.WalkFrom.flatten_replicate' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.WalkFrom.isWalk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.WalkFrom.src_getElem_zero' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.WalkFrom.tgt_getElem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.WalkFrom.tgt_getElem_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.walkFrom_cons' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.walkFrom_flatten' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.walkFrom_nil' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.exists_linear_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.IsSimpleCycle.wt_length_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.wt_exists_cycle_of_not_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.wt_exists_cycle_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.wt_finite_simpleCycles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.wt_isSimpleCycle_of_walkFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.wt_walkFrom_append_iff' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.wt_exists_small_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.wt_gordan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.wt_linear_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.wt_sum_ge_neg_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.wt_den_eq_one_of_padicValRat_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.wt_exists_nat_multiple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.wt_exists_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.wt_padicValRat_finset_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.wt_padicValRat_list_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.wt_padicValRat_slope_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSUnit.eq_of_padicValRat_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.IsSUnit.eq_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.States.eq_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.eq_anchor_of_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.eq_prod_pow_padicValNat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.digitComplexity_le_parityComplexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.digitComplexity_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.digitWords_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.exists_iterate_two_eq_one' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.exists_lt_iterate_eq' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.exists_mod_ne_of_four_dvd' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.exists_parity_word_of_four_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.factorCount_orbitWalk_le_digitComplexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.lastDigitMap_odd_of_four_dvd' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.not_tendsto_div_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.not_tendsto_of_four_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.not_tendsto_of_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.parityComplexity_le_digitComplexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.parityComplexity_le_of_four_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.parityComplexity_le_of_repeat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.tendsto_parity_iff_tendsto_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.decimal_anchor_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.decimal_cycle_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.decimal_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.decimal_parity_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.decimal_parity_one' does not depend on any axioms
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.decimal_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.decimal_simple_cycles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.decimal_visits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.condIOn_of_edgeVal_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.condI_oneWay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.condI_twoLoops' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.factorCount_altWalk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.loops_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.not_condI_twoWay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.oneWay_not_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.oneWay_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.padicValRat_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.states_altWalk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.twoLoops_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.twoLoops_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.twoLoops_no_single_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.twoLoops_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.twoLoops_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.twoLoops_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.twoWay_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.Examples.twoWay_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.condI_of_digitSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.isWalk_orbitWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.states_orbitWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.tendsto_of_condII' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.condIOn_iff_hasPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.countP_src_tgt' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.exists_cycles_of_circulation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.exists_short_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.exists_walk_in_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.length_le_of_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.not_condIOn_iff_exists_circulation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.not_condIOn_iff_hasCirculation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.potential_xor_circulation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.sum_count_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.sum_count_filter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.sum_map_eq_sum_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.IsSimpleCycle.inComp' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.WalkFrom.inComp' depends on axioms: [propext, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.condIOn_of_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.condIOn_tfae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.condI_iff_forall_condIOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.condI_iff_forall_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.exists_cycles_of_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.exists_int_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.exists_list_of_multiset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.exists_path_cycles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.not_int_of_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.path_cycles_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.prod_int_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.prod_slope_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.sum_edgeVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.exists_rat_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.gordan_exclusive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuroborosAvoidFiveBipartiDeepen43155.SlopeGraph.wt_exists_pos_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
