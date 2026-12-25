@@ -18,12 +18,12 @@ sources:
   - title: "Integer cycle products decide superlinear factor complexity of affine walks on finite directed graphs with positive rational slopes"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/cycle-products-factor-complexity-affine-walks"
+    id: "https://doi.org/10.5281/zenodo.25642467"
     type: original-proof
-    location: "Companion page"
+    location: "https://doi.org/10.5281/zenodo.25642467"
     relationship: other
     author_endorsement: participated
-    note: "Companion page of this package. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion page of this package. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/cycle-products-factor-complexity-affine-walks."
   - title: "Linear equations in variables which lie in a multiplicative group"
     authors:
       - "Jan-Hendrik Evertse"
