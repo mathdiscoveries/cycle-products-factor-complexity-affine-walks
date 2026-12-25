@@ -160,7 +160,7 @@ sources:
     location: "Glasgow Mathematical Journal 51 (2009), 243-252"
     relationship: background
     author_endorsement: n/a
-    note: "Lower bound for the complexity of ceiling errors for a fixed rational multiplier. Abstract only."
+    note: "Theorems 3 and 5: linear lower bounds for ceiling errors with a fixed rational multiplier and for parity words of positive integer 3x+1 orbits tending to infinity."
   - title: "Factor complexity of 3x + 1 itineraries of algebraic 2-adic integers"
     authors:
       - "Brandon Yates"
@@ -178,7 +178,7 @@ sources:
     location: "Zenodo (2026)"
     relationship: background
     author_endorsement: n/a
-    note: "Exclusion of Sturmian words for rational inputs. Abstract only."
+    note: "Corollary 9.3: the linear lower bound of Dubickas for parity words of rational starts, which excludes Sturmian words."
   - title: "Beyond Sturmian Words in the 3x+1 Periodicity Conjecture: A Periodic-Approximation and Arithmetic-Height Bridge"
     authors:
       - "Elias De Jesus"
@@ -187,7 +187,7 @@ sources:
     location: "Zenodo (2026)"
     relationship: background
     author_endorsement: n/a
-    note: "Analysis of restricted Rote codings. Abstract only."
+    note: "Theorem 17.2 and Corollary 17.3: an inequality between drift and complexity for rational starts of the 3x+1 map."
   - title: "A DRIFT-SENSITIVE COMPLEXITY BOUND FOR RATIONAL POINTS OF THE 3x + 1 CONJUGACY MAP"
     authors:
       - "Elias De Jesus"
@@ -196,7 +196,7 @@ sources:
     location: "Zenodo (2026)"
     relationship: background
     author_endorsement: n/a
-    note: "Drift-sensitive complexity estimate for the rational conjugacy problem. Abstract only."
+    note: "Theorem 9 and Corollaries 11 and 12: a lower bound by the drift for rational starts of the 3x+1 map, superlinear at zero drift."
   - title: "Linear independence of short families of blocks in rational-power steering words"
     authors:
       - "Jingzhi Chen"
@@ -214,7 +214,7 @@ sources:
     location: "Zenodo (2026)"
     relationship: background
     author_endorsement: n/a
-    note: "Corollary 3.3 and the finite statement after it: ceiling iteration and bounded integer recurrences for one slope p/q, an instance of Theorem A on one vertex for integer states."
+    note: "Theorem 1 with its form (1), and Corollary 3.3. They imply the forward direction of Theorem A when each strongly connected component has all simple cycle slopes below one or all equal to positive integer powers of one non-integer rational above one."
   - title: "The Evertse-Ferretti interval result for a set of weights, and the exponent 1/2 in three complexity bounds"
     authors:
       - "Ralf Stephan"
@@ -233,7 +233,7 @@ sources:
     location: "Zenodo (2026)"
     relationship: background
     author_endorsement: n/a
-    note: "Sturmian words and transcendence of the conjugacy value. Abstract only."
+    note: "Corollaries 4.5, 5.7 and 5.11: superlinear complexity for rational and algebraic starts of the 3x+1 map under a condition on the density of ones."
   - title: "Irrationality of the 3x+1 conjugacy map on codings of irrational rotations"
     authors:
       - "Justin Bondurant-David"
@@ -242,7 +242,7 @@ sources:
     location: "Zenodo (2026)"
     relationship: background
     author_endorsement: n/a
-    note: "Irrationality for rotation codings by arcs. Abstract only."
+    note: "Theorem 1.1: no rational start of the 3x+1 map codes an irrational rotation by an arc."
 
   - title: "Rauzy Core Pruning, Explicit Low-Complexity Descent Horizons, and Subsequence-Free Local Forms for Rational Collatz Trajectories"
     authors:
