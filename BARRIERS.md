@@ -62,5 +62,5 @@ Bombieri and W. Gubler, *Heights in Diophantine Geometry*, Chapter 7.
 ## What the proof does not give
 
 The integers `K` and `n_0` of condition (II) are not computed. The proof argues by contradiction
-along a nonprincipal ultrafilter, and the Subspace Theorem gives no bound for the exceptional
-subspaces.
+along a nonprincipal ultrafilter, and the cited form of the Subspace Theorem gives no
+bound for the exceptional subspaces.

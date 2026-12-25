@@ -5,7 +5,7 @@
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "title": "Integer cycle products decide superlinear factor complexity of affine walks on graphs with rational slopes",
+  "title": "Integer cycle products decide superlinear factor complexity of affine walks on finite directed graphs with positive rational slopes",
   "description": "Let G be a finite directed multigraph whose edges carry positive rational slopes. Condition (I) says that no strongly connected component contains a nonempty multiset of simple cycles whose product of slopes is an integer. Condition (II) asks, for all rational translations, A>0, B>=1, 0<eta<=1, for some integer K>=2 such that for all large n every length-Kn walk with affine states |x_0|<=2^(Bn), |x_i|>=2^(eta*n), den(x_i)<=2^(Bn) has more than An distinct length-n factors. Theorem A states that (I) and (II) are equivalent. If (I) fails, explicit walks with integer states have at most An factors. Theorem B: for integers b>=2, b=2 mod 4, including 10, every positive integer orbit of the last-digit map T_b is eventually periodic or has parity complexity P(n) with P(n)/n -> infinity. Lean proves 5 of 5 compared statements. The direction from (I) to (II), and with it Theorem B, assumes two published theorems that Mathlib lacks: the finiteness theorem for S-unit equations and Schlickewei's p-adic Subspace Theorem. The other direction assumes neither. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/cycle-products-factor-complexity-affine-walks",
   "upload_type": "software",
   "access_right": "open",
@@ -79,6 +79,91 @@
       "identifier": "https://annals.math.princeton.edu/wp-content/uploads/annals-v165-n2-p04.pdf",
       "relation": "references",
       "scheme": "url"
+    },
+    {
+      "identifier": "10.1017/S0017089508004655",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25513182",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.22920055",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23045140",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23071769",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25443749",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25392558",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2611.16536",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.5281/zenodo.21543841",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23604489",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://rstation.ai/problems/collatz/papers/235",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://rstation.ai/problems/collatz/papers/236",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://rstation.ai/problems/collatz/papers/240",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://rstation.ai/problems/collatz/papers/243",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24673248",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25102049",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25275581",
+      "relation": "references",
+      "scheme": "doi"
     }
   ],
   "notes": "Unrefereed. Generated and checked by AI systems."
