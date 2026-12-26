@@ -1,0 +1,140 @@
+{
+  "schema_version": 2,
+  "discipline": "pure-math",
+  "sources_sha256": "61c7cfe76ce06a87c47b103999edb782cd1f5ca25ca971e274963578d94648f3",
+  "scope": {
+    "axiom_reports": 557,
+    "specification_definitions": 18,
+    "compared_theorems": 5,
+    "supporting": 552,
+    "note": "Verify.lean lists 557 distinct axiom queries, 5 compared theorems and 552 supporting declarations including sanity witnesses. The comparator separately checked 18 definition entries, with 13 named definitions or structures in the packet. Helpers and generated declarations need not have standalone axiom queries."
+  },
+  "cited_hypotheses": [
+    "CycleProductsFactorComplexityAffineWalks.SUnitFiniteness",
+    "CycleProductsFactorComplexityAffineWalks.SchlickeweiSubspace"
+  ],
+  "claims": [
+    {
+      "claim_id": "C1",
+      "is_main": true,
+      "informal_statement": "For every finite directed multigraph $G$ with positive rational\nslopes, conditions (I) and (II) are equivalent.",
+      "lean_theorem": "CycleProductsFactorComplexityAffineWalks.theoremA",
+      "lean_statement_sha256": "5736e52c5bc6359955437268920d8bc43fa43556cc081cf28a9a75f0c80915e1",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CycleProductsFactorComplexityAffineWalks.Sanity.theoremA_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "With both disclosed arithmetic inputs, the first conjunct gives the equivalence for every finite graph. Rotations preserve products and component membership, and repetitions are allowed. The second conjunct also gives the construction in C3."
+    },
+    {
+      "claim_id": "C2",
+      "is_main": true,
+      "informal_statement": "Theorem A(a). Assuming the two published theorems, condition (I) implies condition (II).",
+      "lean_theorem": "CycleProductsFactorComplexityAffineWalks.theoremA_a",
+      "lean_statement_sha256": "0c9c95ed63273a9a711d14cd864cfcbfc73d1886c9b1e426c6fe739a7b904045",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CycleProductsFactorComplexityAffineWalks.Sanity.theoremA_a_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Under both disclosed inputs the implication has the full translation and parameter quantifiers. K and n₀ precede all n, walks and states. Both endpoints enter the magnitude and denominator constraints. The factor bound is strict."
+    },
+    {
+      "claim_id": "C3",
+      "is_main": true,
+      "informal_statement": "Theorem A(b). If (I) fails, there are reals A >= 1 and B >= 1 such that for all integers K >= 2 and n >= K some walk of length Kn has positive integer states for the zero translations with x_0 <= 2^(Bn), all states at least 2^n, and at most An factors of length n; so (II) fails for the zero translations, these A and B, and eta = 1.",
+      "lean_theorem": "CycleProductsFactorComplexityAffineWalks.theoremA_b",
+      "lean_statement_sha256": "d170b7273b8e9aa3ef5388ea5c6610eb8bfe4dfe0f9970bbcac3962dd525c0d5",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CycleProductsFactorComplexityAffineWalks.Sanity.theoremA_b_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "No external input. The same A and B work for all 2 ≤ K ≤ n. Natural states cast exactly to rationals and the lower bound forces positivity through Kn. Failure at zero translations and η = 1 is explicit."
+    },
+    {
+      "claim_id": "C4",
+      "is_main": true,
+      "informal_statement": "Theorem B. Assuming the two published theorems, for every integer b >= 2 with b = 2 mod 4 and every positive integer x_0, the orbit of x_0 under the last-digit map T_b is eventually periodic or its parity complexity satisfies P(n)/n tending to infinity.",
+      "lean_theorem": "CycleProductsFactorComplexityAffineWalks.theoremB",
+      "lean_statement_sha256": "494c7f80fe6ae2fd5958aea8e1e555cfe5496da27db63b6acca34d4081326fce",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CycleProductsFactorComplexityAffineWalks.Sanity.theoremB_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Under both disclosed inputs the remainder condition forces b ≥ 2 and even. A repeat compares entire states at distinct times. The alternative is divergence of the real ratio along all sufficiently large lengths, using parity blocks from all starting times."
+    },
+    {
+      "claim_id": "C5",
+      "is_main": true,
+      "informal_statement": "Theorem B for b = 10.",
+      "lean_theorem": "CycleProductsFactorComplexityAffineWalks.theoremB_decimal",
+      "lean_statement_sha256": "81c56087ed4f000ad25d08c0e11c419ac94ff5b50c47d0d5912b9027190adb9d",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CycleProductsFactorComplexityAffineWalks.Sanity.theoremB_decimal_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Under both disclosed inputs the general result specializes to 10 for every positive start. No residue restriction excludes repeated transitions. Existence of an infinitely switching trajectory is not asserted."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "CycleProductsFactorComplexityAffineWalks.SchlickeweiSubspace",
+      "kind": "junk_value_api",
+      "justification": "The supremum over Fin m has m ≥ 2 entries. A nonzero integer vector has a coordinate of absolute value at least one, so the maximum is positive even before the real cast and negative power."
+    },
+    {
+      "declaration": "CycleProductsFactorComplexityAffineWalks.factorCount",
+      "kind": "nat_truncating_sub",
+      "justification": "For length L, the natural difference L + 1 − n counts precisely the valid starts. It gives zero for n > L and L + 1 starts for n = 0, whose image consists of the single empty word."
+    },
+    {
+      "declaration": "CycleProductsFactorComplexityAffineWalks.lastDigitMap",
+      "kind": "division_operator",
+      "justification": "The divisor is 2. For even x division is exact. For odd x and even positive b, x mod b is odd, hence (x mod b) x + 1 is even. Positive inputs stay positive."
+    },
+    {
+      "declaration": "CycleProductsFactorComplexityAffineWalks.lastDigitMap",
+      "kind": "modulo_operator",
+      "justification": "The parity modulus is 2. In the claims b is positive and even by the congruence or b = 10. The natural remainder is the unique digit between 0 and b − 1."
+    },
+    {
+      "declaration": "CycleProductsFactorComplexityAffineWalks.parityComplexity",
+      "kind": "junk_value_api",
+      "justification": "Every coordinate of a length n block lies in {0,1}. The range is nonempty at t = 0 and has at most 2^n elements. parityWords_finite proves finiteness by containment in a finite function set. Set.ncard counts a finite set even for n = 0."
+    },
+    {
+      "declaration": "CycleProductsFactorComplexityAffineWalks.parityComplexity",
+      "kind": "modulo_operator",
+      "justification": "Remainder modulo 2 of the iterate at t + i is its parity bit. The fixed modulus is positive and every start t is included."
+    },
+    {
+      "declaration": "CycleProductsFactorComplexityAffineWalks.theoremB",
+      "kind": "division_operator",
+      "justification": "The quotient uses real casts on both sides. Every n ≥ 1 has positive denominator. The totalized value at zero cannot affect Tendsto atTop."
+    },
+    {
+      "declaration": "CycleProductsFactorComplexityAffineWalks.theoremB",
+      "kind": "modulo_operator",
+      "justification": "Natural remainder b % 4 = 2 is precisely b = 4q + 2 for natural q. The modulus is positive and all and only the intended bases occur."
+    },
+    {
+      "declaration": "CycleProductsFactorComplexityAffineWalks.theoremB_decimal",
+      "kind": "division_operator",
+      "justification": "At b = 10 this is still real division by the block length. The tail n ≥ 1 avoids zero and determines the limit at infinity."
+    }
+  ],
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "external_hypotheses": [
+    {
+      "name": "CycleProductsFactorComplexityAffineWalks.SUnitFiniteness",
+      "class": "external_literature_not_in_mathlib",
+      "citation": "Theorem 1.1 in J.-H. Evertse, H. P. Schlickewei and W. M. Schmidt (2002), Linear equations in variables which lie in a multiplicative group, Annals of Mathematics 155, 807-836 (arXiv:math/0409604), in the case K = Q and Gamma = (U_S)^n, the n-tuples of S-units of Q, a group of finite rank; the finiteness of nondegenerate solutions over number fields is due to J.-H. Evertse (1984), On sums of S-units and linear recurrences, Compositio Math. 53, 225-244, and A. J. van der Poorten and H. P. Schlickewei (1982)."
+    },
+    {
+      "name": "CycleProductsFactorComplexityAffineWalks.SchlickeweiSubspace",
+      "class": "external_literature_not_in_mathlib",
+      "citation": "Theorem 2.3 (H. P. Schlickewei's p-adic Subspace Theorem) in Yu. F. Bilu (2008), The many faces of the Subspace Theorem (after Adamczewski, Bugeaud, Corvaja, Zannier...), Seminaire Bourbaki Expose 967, Asterisque 317, 1-38 (arXiv:0907.2098), for linear forms with rational coefficients, m >= 2 variables and nonzero integer vectors; the number-field form is Bilu's Theorem 2.5, from H. P. Schlickewei (1977), The p-adic Thue-Siegel-Roth-Schmidt theorem, Arch. Math. 29, 267-270, with a proof in E. Bombieri and W. Gubler, Heights in Diophantine Geometry, Chapter 7."
+    }
+  ],
+  "open_problems": []
+}

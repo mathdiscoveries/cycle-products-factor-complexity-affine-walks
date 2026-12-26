@@ -2,8 +2,8 @@
 
 The statements are those of `target.md`. This file maps the steps of the written proof `proof.md` to
 the Lean theorems that prove or replace them, and lists where the Lean proof takes another route.
-Unless a name is qualified, it lies in the namespace `OuroborosAvoidFiveBipartiDeepen43155`. All files
-are in `OuroborosAvoidFiveBipartiDeepen43155/`.
+Unless a name is qualified, it lies in the namespace `CycleProductsFactorComplexityAffineWalks`. All files
+are in `CycleProductsFactorComplexityAffineWalks/`.
 
 The two results that the written proof uses without proof, Theorem SU and Theorem ST, are the
 hypotheses `SUnitFiniteness` and `SchlickeweiSubspace` of `Defs.lean`. They enter only through

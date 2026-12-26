@@ -1,4 +1,4 @@
-# Formalization Status (`OuroborosAvoidFiveBipartiDeepen43155`)
+# Formalization Status (`CycleProductsFactorComplexityAffineWalks`)
 
 **Remaining barriers: 0 of 5 compared theorems. External hypotheses: 2.**
 

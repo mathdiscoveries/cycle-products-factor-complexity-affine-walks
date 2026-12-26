@@ -2,11 +2,11 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "OuroborosAvoidFiveBipartiDeepen43155.theoremA",
-    "OuroborosAvoidFiveBipartiDeepen43155.theoremA_a",
-    "OuroborosAvoidFiveBipartiDeepen43155.theoremA_b",
-    "OuroborosAvoidFiveBipartiDeepen43155.theoremB",
-    "OuroborosAvoidFiveBipartiDeepen43155.theoremB_decimal"
+    "CycleProductsFactorComplexityAffineWalks.theoremA",
+    "CycleProductsFactorComplexityAffineWalks.theoremA_a",
+    "CycleProductsFactorComplexityAffineWalks.theoremA_b",
+    "CycleProductsFactorComplexityAffineWalks.theoremB",
+    "CycleProductsFactorComplexityAffineWalks.theoremB_decimal"
   ],
   "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
   "enable_nanoda": false

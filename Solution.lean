@@ -5,4 +5,4 @@ Authors: Tyler B. Hughes
 -/
 module
 
-public import OuroborosAvoidFiveBipartiDeepen43155
+public import CycleProductsFactorComplexityAffineWalks

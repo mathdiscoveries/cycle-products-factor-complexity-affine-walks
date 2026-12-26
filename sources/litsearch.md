@@ -3,7 +3,7 @@
 > This package omits the external script described here.
 
 Claim: Integer cycle products decide superlinear factor complexity of affine walks on graphs with rational slopes
-Pod: ouroboros-avoid-five-biparti-deepen-43155befc6a0; role: novelty.
+Role: novelty.
 Written with the external script (the literature-search skill).
 
 ## Budget
@@ -16,8 +16,8 @@ Written with the external script (the literature-search skill).
 | 2026-12-24T21:57:01Z | hexagon |  |  | Collatz parity factor complexity | 0 | 0 | records/20261224T215701Z-hexagon-collatz-parity-factor-complexity.json |
 | 2026-12-24T21:57:03Z | datacite |  |  | Weaver AND (conjecture OR Collatz) | 47 | 10 | records/20261224T215703Z-datacite-weaver-and-conjecture-or-collatz.json |
 | 2026-12-24T21:57:07Z | oeis |  |  | Collatz last digit | 10+ | 10 | records/20261224T215707Z-oeis-collatz-last-digit.json |
-| 2026-12-24T21:57:09Z | scholar | ouroboros-avoid-five-biparti-deepen-43155befc6a0 | novelty | symbolic dynamics affine cocycles subword complexity Collatz |  | 2 | records/20261224T215709Z-scholar-symbolic-dynamics-affine-cocycles-subwor.json |
-| 2026-12-24T21:57:12Z | core | ouroboros-avoid-five-biparti-deepen-43155befc6a0 | novelty | rational register automata substring complexity affine transformations | 4168823 | 10 | records/20261224T215712Z-core-rational-register-automata-substring-com.json |
+| 2026-12-24T21:57:09Z | scholar |  | novelty | symbolic dynamics affine cocycles subword complexity Collatz |  | 2 | records/20261224T215709Z-scholar-symbolic-dynamics-affine-cocycles-subwor.json |
+| 2026-12-24T21:57:12Z | core |  | novelty | rational register automata substring complexity affine transformations | 4168823 | 10 | records/20261224T215712Z-core-rational-register-automata-substring-com.json |
 | 2026-12-24T21:57:52Z | arxiv |  |  | The p-adic Thue-Siegel-Roth-Schmidt theorem | 0 | 0 | records/20261224T215752Z-arxiv-the-p-adic-thue-siegel-roth-schmidt-theo.json |
 | 2026-12-24T21:57:54Z | arxiv |  |  | Uniqueness theorems for periodic functions | 0 | 0 | records/20261224T215754Z-arxiv-uniqueness-theorems-for-periodic-functio.json |
 | 2026-12-24T21:58:00Z | arxiv |  |  | 3x+1 parity superlinear complexity | 0 | 0 | records/20261224T215800Z-arxiv-3x-1-parity-superlinear-complexity.json |

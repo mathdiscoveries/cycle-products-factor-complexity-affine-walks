@@ -37,14 +37,14 @@ does not have; they are explicit hypotheses, described in `BARRIERS.md`:
 - `SchlickeweiSubspace`: Schlickewei's `p`-adic Subspace Theorem for linear forms with rational
   coefficients and integer vectors (Schlickewei 1977; Bilu 2008, Theorem 2.3).
 
-1. `OuroborosAvoidFiveBipartiDeepen43155.theoremA`: Theorem A, the equivalence of (I) and (II) and
+1. `CycleProductsFactorComplexityAffineWalks.theoremA`: Theorem A, the equivalence of (I) and (II) and
    the walks of part (b). It assumes both hypotheses.
-2. `OuroborosAvoidFiveBipartiDeepen43155.theoremA_a`: (I) implies (II). It assumes both hypotheses.
-3. `OuroborosAvoidFiveBipartiDeepen43155.theoremA_b`: Theorem A(b), together with the failure of
+2. `CycleProductsFactorComplexityAffineWalks.theoremA_a`: (I) implies (II). It assumes both hypotheses.
+3. `CycleProductsFactorComplexityAffineWalks.theoremA_b`: Theorem A(b), together with the failure of
    (II) for the zero translations, these `A` and `B`, and `η = 1`. It assumes neither hypothesis.
-4. `OuroborosAvoidFiveBipartiDeepen43155.theoremB`: Theorem B for every integer `b ≥ 2` with
+4. `CycleProductsFactorComplexityAffineWalks.theoremB`: Theorem B for every integer `b ≥ 2` with
    `b ≡ 2 (mod 4)`. It assumes both hypotheses.
-5. `OuroborosAvoidFiveBipartiDeepen43155.theoremB_decimal`: Theorem B for `b = 10`. It assumes both
+5. `CycleProductsFactorComplexityAffineWalks.theoremB_decimal`: Theorem B for `b = 10`. It assumes both
    hypotheses.
 
 The integers `K` and `n_0` of condition (II) are not computed: the proof is by contradiction and the
@@ -55,7 +55,7 @@ theorems, the 33 theorems of `Sanity.lean` and 5 structure projections.
 
 ## Layout
 
-All library files are in `OuroborosAvoidFiveBipartiDeepen43155/`.
+All library files are in `CycleProductsFactorComplexityAffineWalks/`.
 
 - `Challenge.lean`: the definitions and the five statements, on top of Mathlib only.
 - `Solution.lean`: the same five statements, proved by the library.
@@ -136,10 +136,10 @@ All library files are in `OuroborosAvoidFiveBipartiDeepen43155/`.
 
 ```sh
 lake exe cache get
-lake build OuroborosAvoidFiveBipartiDeepen43155 OuroborosAvoidFiveBipartiDeepen43155.Sanity Solution
-lake env lean OuroborosAvoidFiveBipartiDeepen43155/Verify.lean
+lake build CycleProductsFactorComplexityAffineWalks CycleProductsFactorComplexityAffineWalks.Sanity Solution
+lake env lean CycleProductsFactorComplexityAffineWalks/Verify.lean
 ```
 
 Companion page: https://mathdiscoveries.org/results/cycle-products-factor-complexity-affine-walks
 
-Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.

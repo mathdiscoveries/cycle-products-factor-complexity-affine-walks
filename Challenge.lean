@@ -22,7 +22,7 @@ Statements of Theorem A (conditions (I) and (II) are equivalent for every finite
 with positive rational slopes; its parts (a) and (b)) and of Theorem B (every orbit of positive
 integers under a last-digit map `T_b` with `b ≥ 2` and `b ≡ 2 (mod 4)` is eventually periodic or has
 superlinear parity complexity, in general and for `b = 10`). The definitions are those of
-`OuroborosAvoidFiveBipartiDeepen43155/Defs.lean`, word for word.
+`CycleProductsFactorComplexityAffineWalks/Defs.lean`, word for word.
 
 Theorem A(b) is stated with no hypothesis. Theorem A, Theorem A(a) and the two forms of
 Theorem B take as hypotheses two published theorems that Mathlib does not contain:
@@ -33,7 +33,7 @@ Bourbaki survey (2008), for rational coefficients). The proofs here are placehol
 
 @[expose] public section
 
-namespace OuroborosAvoidFiveBipartiDeepen43155
+namespace CycleProductsFactorComplexityAffineWalks
 
 /-- A directed multigraph with vertex type `V` and edge type `E`: every edge `e` has a source
 `src e`, a target `tgt e` and a slope `slope e`, a positive rational. Loops (`src e = tgt e`) and
@@ -241,4 +241,4 @@ theorem theoremB_decimal (hSU : SUnitFiniteness) (hST : SchlickeweiSubspace)
       Tendsto (fun n : ℕ => (parityComplexity 10 x₀ n : ℝ) / (n : ℝ)) atTop atTop := by
   sorry
 
-end OuroborosAvoidFiveBipartiDeepen43155
+end CycleProductsFactorComplexityAffineWalks

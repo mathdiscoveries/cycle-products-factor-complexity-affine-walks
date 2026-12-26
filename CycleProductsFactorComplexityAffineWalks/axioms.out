@@ -1,0 +1,1072 @@
+'CycleProductsFactorComplexityAffineWalks.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.theoremA_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.theoremA_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.theoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.theoremB_decimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.CompSeq.isWalk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.IsPosNat.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.IsPosNat.pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.WalkFrom.isWalk_periodicWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.exists_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.exists_slope_denom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.factorCount_periodicWord_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.few_factors_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.few_factors_of_not_condI' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.getElem_periodicWord' depends on axioms: [propext]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.isPosNat_natCast' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.isPosNat_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.length_periodicWord' depends on axioms: [propext]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.prod_range_mod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.condII_of_condI' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSInt.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSInt.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSInt.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSInt.of_den_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSInt.padicValRat_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSInt.prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSInt.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSInt.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSUnit.abs_mul_prod_padicNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSUnit.div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSUnit.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSUnit.isSInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSUnit.logb_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSUnit.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSUnit.ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSUnit.padicValRat_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSUnit.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSUnit.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSUnit.prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSUnit.zpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.abs_le_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.abs_mul_prod_padicNorm_le_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.abs_padicValRat_le_of_height_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.den_le_height' depends on axioms: [propext]
+'CycleProductsFactorComplexityAffineWalks.den_le_height'' depends on axioms: [propext]
+'CycleProductsFactorComplexityAffineWalks.den_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.dvd_of_eq_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.exists_int_mul_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.height_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.height_div_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.height_eq_den_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.height_intCast' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.height_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.height_inv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.height_le_of_eq_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.height_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.height_natCast' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.height_neg' depends on axioms: [propext]
+'CycleProductsFactorComplexityAffineWalks.height_one' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.height_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.height_prod_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.height_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.height_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.height_zero' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.height_zpow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.inv_height_le_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.isSInt_iff_exists_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.isSInt_intCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.isSInt_natCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.isSUnit_natCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.isSUnit_of_eq_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.isSUnit_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.isSUnit_prime_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.le_of_pow_le_two_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.natAbs_num_le_height' depends on axioms: [propext]
+'CycleProductsFactorComplexityAffineWalks.neg_le_padicValRat_of_den_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.neg_padicValRat_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.one_le_height' depends on axioms: [propext]
+'CycleProductsFactorComplexityAffineWalks.padicNorm_le_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.padicNorm_le_pow_padicValNat_den' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.padicValRat_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.pow_natAbs_padicValRat_le_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.prod_pow_padicValNat_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.subspace_sint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.card_image_le_of_determined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.digitGraph_condI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.digitSlope_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.factorCount_orbitWalk_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.half_pos_of_mod_four' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.lastDigitMap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.lastDigitMap_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.lastDigitMap_mod_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.lastDigitMap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.mod_eq_of_mod_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.orbit_digits_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.parityWords_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.theoremB_of_condII' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.no_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.ev_of_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.exists_dom_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.exists_mem_eventually' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.exists_rel_of_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.exists_tendsto_of_bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.li_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.li_special' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.nsU_le_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.prod_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.subspace_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.Adapted.indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.coe_mem_Rr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.coe_ne_zero_Ff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.dt_ne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.dt_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.evA_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.evK_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.exists_adapted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.exists_dt_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.exists_frac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.exists_opt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.gd_of_mem_Ff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.germ_eq_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.germ_ne_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.germ_sum_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.mem_Rr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.opt_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.rtG_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.rtG_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.span_Yv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.false_of_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.forms_contra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.formP_apply_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.formP_apply_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.li_formP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.box_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.card_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.conv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.evE_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.evE_conv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.exists_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.exists_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.mem_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.polOf_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.support_conv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.Γc_torsionFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.γexp_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.γexp_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.Gd_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.Gd_Y0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.Jf_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.ev_mon_δe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.ev_φb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.ev_ψb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.exists_bstar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.exists_ev_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.gap_of_S3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.gap_φ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.gap_ψ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.Mt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.Mt_isSUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.Mt_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.ev_Mt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.height_Mt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.height_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.mem_Kc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.monC_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.mon_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.mon_isSUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.mon_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.mon_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.mon_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.mon_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.mon_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.mon_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.mon_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.mon_zsmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.zsmul_mem_Kc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.Gd.div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.Gd.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.Gd.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.Gd.tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.Gd_evF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.Gd_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.HB.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.HB.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.HB.div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.HB.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.HB.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.HB.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.HB.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.HB_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.HB_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.HB_evF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.HB_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.HB_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.ReducedSet.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.abs_logb_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.evF_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.evF_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.evF_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.evF_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.evF_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.evF_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.evF_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.exists_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.k_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.le_two_rpow_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.le_two_rpow_mul_of_logb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.linearCombination_apply_pt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.lr_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.mon_add_fun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.one_le_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.rate_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.rate_const_of_ev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.rate_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.rate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.rate_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.rate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.rate_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.rate_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.sunit_prod_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.support_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.tendsto_k_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.tendsto_ρ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.ρ_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.ρ_eq_of_sub_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.ρ_of_mem_Kc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.exists_Np' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.exists_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.local_le_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.local_mul_sunit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.padicNorm_le_two_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.row_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Ns.δe_notMem_Kc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.abs_b_le_rdGrowth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.abs_states_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.inComp_of_run' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.one_le_rdGrowth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.slope_le_rdGrowth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.src_ne_of_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.walk_reach_src' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.walk_tgt_eq_src' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.exists_frequently_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.exists_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.exists_subseq_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.factorCount_drop_take_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.not_of_lt_rdNext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.rdNext_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.exists_compSeq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.condIIAt_edgeless' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.condII_edgeless' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.condI_loopHalf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.factorCount_alternating' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.factorCount_alternating_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.factorCount_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.factorCount_replicate_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.isSimpleCycle_loopOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.isWalk_arrow_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.isWalk_loopOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.iterate_lastDigitMap_one' does not depend on any axioms
+'CycleProductsFactorComplexityAffineWalks.Sanity.lastDigitMap_cycle' does not depend on any axioms
+'CycleProductsFactorComplexityAffineWalks.Sanity.lastDigitMap_ne' does not depend on any axioms
+'CycleProductsFactorComplexityAffineWalks.Sanity.loopHalf_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.not_condIIAt_loopOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.not_condII_loopOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.not_condI_loopOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.not_condI_loopsExample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.not_isSimpleCycle_arrow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.not_isSimpleCycle_loopOne_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.not_isWalk_arrow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.not_reach_arrow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.not_states_loopOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.parityComplexity_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.parityComplexity_one_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.parityComplexity_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.reach_arrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.states_loopHalf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.theoremA_a_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.theoremA_b_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.theoremA_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Sanity.theoremB_decimal_nonvacuous' does not depend on any axioms
+'CycleProductsFactorComplexityAffineWalks.Sanity.theoremB_nonvacuous' does not depend on any axioms
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.S3_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.coord_phi_psi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.numGroups_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.coord_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.coord_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.coord_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.eventually_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.system_of_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.gt_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.gt_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.nxt_le_gt_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.gt_le_bnd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.gt_succ_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.mul_le_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.runEnd_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.run_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.run_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.run_periodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.bnd_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.bnd_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.padicValRat_le_of_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.branchConst_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.branchConst_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.branchConst_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.branch_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.branch_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.branch_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.branch_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.branch_replicate_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.branch_rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.height_anchor_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.height_branchConst_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.height_invSlope_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.invSlope_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.invSlope_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.invSlope_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.invSlope_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.invSlope_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.isSInt_branchConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.isSUnit_invSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.isWalk_flatten_replicate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.S4_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.S5_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.coord_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.delta_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.one_le_β' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.tripAt_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.coord_sint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.delta_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.den_dvd_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.den_dvd_delta_x0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.height_invSlope_take' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.arc_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.card_facs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.card_marks_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.card_trMarks_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.exists_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.factorCount_eq_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.first_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.first_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.isMarked_iff_of_node_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.isMarked_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.le_nxt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.lt_of_not_isMarked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.mem_facs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.node_getElem?' depends on axioms: [propext]
+'CycleProductsFactorComplexityAffineWalks.FG.node_mem_facs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.node_ne_of_unmarked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.node_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.node_succ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.nxt_eq_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.nxt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.nxt_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.nxt_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.nxt_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.one_le_outdeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.sig_add_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.sum_outdeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.sum_sig_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.take_mem_facs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.trans_mem_facs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.trans_take' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.unmarked_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.exists_globalOK' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.exists_system_of_compSeq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.mem_primeSet_of_b' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.mem_primeSet_of_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.primeSet_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.branchConst_take_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.group_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.height_triple_Q' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.height_triple_R' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.shape_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.size_Qout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.size_R' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.branchConst_take_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.exists_int_of_den_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.invSlope_take_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.isSInt_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.shape_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.take_eq_take_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.S1_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.gt_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.length_tripList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.tripAt_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.tripAt_tauOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.PeriodOn.gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.PeriodOn.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.PeriodOn.mono' depends on axioms: [propext]
+'CycleProductsFactorComplexityAffineWalks.PeriodOn.of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.PeriodOn.take_drop_add' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.PeriodOn.take_drop_add_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.PeriodOn.take_drop_rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.PeriodOn.take_eq_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.PeriodOn.take_eq_flatten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.periodOn_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.periodOn_iff_hasPeriod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.periodOn_of_take_eq' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.exists_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.exists_window_rep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.min_le_rho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.node_rho_mem_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.periodOn_rho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.rho_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.rho_lt_of_lt_runLen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.rho_lt_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.rho_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.rho_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.rho_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.rho_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.rho_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.rho_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.runEnd_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.runEnd_le_of_noRep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.runEnd_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.runStart_le_runEnd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.runY2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.runY_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.run_noRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.run_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.height_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.height_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.height_x0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.isWalk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.one_le_k' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.x_ne_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.ScaleOK.x_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.hlog_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.pow_eq_two_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.card_gaps_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.card_image_shape_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.exists_short_long' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.gdat_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.iter_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.iter_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.le_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.rep_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.runC_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.runC_le_runLen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.shape_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.FG.take_drop_eq_drop_take' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.card_image_le_of_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.System.one_le_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.exists_system' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.IsSimpleCycle.walkFrom' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.IsWalk.walkFrom_cons' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.Reach.exists_walkFrom' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.WalkFrom.append' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.WalkFrom.flatten_replicate' depends on axioms: [propext,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.WalkFrom.isWalk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.WalkFrom.src_getElem_zero' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.WalkFrom.tgt_getElem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.WalkFrom.tgt_getElem_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.walkFrom_cons' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.walkFrom_flatten' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.walkFrom_nil' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.exists_linear_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.IsSimpleCycle.wt_length_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.wt_exists_cycle_of_not_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.wt_exists_cycle_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.wt_finite_simpleCycles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.wt_isSimpleCycle_of_walkFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.wt_walkFrom_append_iff' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.wt_exists_small_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.wt_gordan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.wt_linear_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.wt_sum_ge_neg_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.wt_den_eq_one_of_padicValRat_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.wt_exists_nat_multiple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.wt_exists_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.wt_padicValRat_finset_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.wt_padicValRat_list_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.wt_padicValRat_slope_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSUnit.eq_of_padicValRat_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.IsSUnit.eq_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.States.eq_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.eq_anchor_of_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.eq_prod_pow_padicValNat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.digitComplexity_le_parityComplexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.digitComplexity_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.digitWords_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.exists_iterate_two_eq_one' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.exists_lt_iterate_eq' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.exists_mod_ne_of_four_dvd' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.exists_parity_word_of_four_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.factorCount_orbitWalk_le_digitComplexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.lastDigitMap_odd_of_four_dvd' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.not_tendsto_div_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.not_tendsto_of_four_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.not_tendsto_of_repeat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.parityComplexity_le_digitComplexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.parityComplexity_le_of_four_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.parityComplexity_le_of_repeat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.tendsto_parity_iff_tendsto_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.decimal_anchor_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.decimal_cycle_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.decimal_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.decimal_parity_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.decimal_parity_one' does not depend on any axioms
+'CycleProductsFactorComplexityAffineWalks.Examples.decimal_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.decimal_simple_cycles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.decimal_visits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.condIOn_of_edgeVal_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.condI_oneWay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.condI_twoLoops' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.factorCount_altWalk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.loops_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.not_condI_twoWay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.oneWay_not_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.oneWay_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.padicValRat_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.states_altWalk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.twoLoops_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.twoLoops_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.twoLoops_no_single_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.twoLoops_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.twoLoops_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.twoLoops_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.twoWay_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.Examples.twoWay_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.condI_of_digitSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.isWalk_orbitWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.states_orbitWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.tendsto_of_condII' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.condIOn_iff_hasPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.countP_src_tgt' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.exists_cycles_of_circulation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.exists_short_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.exists_walk_in_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.length_le_of_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.not_condIOn_iff_exists_circulation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.not_condIOn_iff_hasCirculation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.potential_xor_circulation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.sum_count_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.sum_count_filter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.sum_map_eq_sum_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.IsSimpleCycle.inComp' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.WalkFrom.inComp' depends on axioms: [propext, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.condIOn_of_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.condIOn_tfae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.condI_iff_forall_condIOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.condI_iff_forall_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.exists_cycles_of_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.exists_int_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.exists_list_of_multiset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.exists_path_cycles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.not_int_of_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.path_cycles_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.prod_int_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.prod_slope_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.sum_edgeVal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.exists_rat_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.gordan_exclusive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleProductsFactorComplexityAffineWalks.SlopeGraph.wt_exists_pos_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

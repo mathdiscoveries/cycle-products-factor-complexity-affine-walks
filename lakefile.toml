@@ -1,6 +1,6 @@
-name = "OuroborosAvoidFiveBipartiDeepen43155"
+name = "CycleProductsFactorComplexityAffineWalks"
 version = "0.1.0"
-defaultTargets = ["OuroborosAvoidFiveBipartiDeepen43155", "Challenge", "Solution"]
+defaultTargets = ["CycleProductsFactorComplexityAffineWalks", "Challenge", "Solution"]
 
 [leanOptions]
 autoImplicit = false
@@ -12,7 +12,7 @@ scope = "leanprover-community"
 rev = "v4.35.0"
 
 [[lean_lib]]
-name = "OuroborosAvoidFiveBipartiDeepen43155"
+name = "CycleProductsFactorComplexityAffineWalks"
 
 [[lean_lib]]
 name = "Challenge"
