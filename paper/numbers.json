@@ -1,0 +1,82 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "decimal_return",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_digits",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "kappa": {
+      "auxiliary": false,
+      "key": "kappa",
+      "note": "First digits of 1/log2(3/2), truncated",
+      "ratio": null,
+      "raw": "1.7095",
+      "tex": "1.7095",
+      "word": null
+    },
+    "parity": {
+      "auxiliary": false,
+      "key": "parity",
+      "note": "Parity in time order",
+      "ratio": null,
+      "raw": "1100",
+      "tex": "1100",
+      "word": "one thousand one hundred"
+    },
+    "state0": {
+      "auxiliary": false,
+      "key": "state0",
+      "note": "Decimal iterate at time 0",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "state1": {
+      "auxiliary": false,
+      "key": "state1",
+      "note": "Decimal iterate at time 1",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "state2": {
+      "auxiliary": false,
+      "key": "state2",
+      "note": "Decimal iterate at time 2",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "state3": {
+      "auxiliary": false,
+      "key": "state3",
+      "note": "Decimal iterate at time 3",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "state4": {
+      "auxiliary": false,
+      "key": "state4",
+      "note": "Decimal iterate at time 4",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    }
+  }
+}
