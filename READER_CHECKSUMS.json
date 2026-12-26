@@ -3,6 +3,14 @@
   "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that the audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does.",
   "files": [
     {
+      "path": ".zenodo.json",
+      "source_sha256": "f1fcd6fde48895acb36c8221009979cec7d7fe05e8f34194c0ba5bdb233dcf0c",
+      "source_lines": 170,
+      "reader_sha256": "3a69a5cc0de1dd45a1ece1d041495379f6afb926073c5e6462b9163af608a07a",
+      "reader_lines": 180,
+      "summary": "standalone reader metadata export"
+    },
+    {
       "path": "CITATION.cff",
       "source_sha256": "cb6e31cd02e188b697cd9095cb4f1c28071a50b63c3dbe26c98a2a276283485f",
       "source_lines": 10,
@@ -36,10 +44,10 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "2faaf8dfca589efa5324e2bf010e489396409126d355a516a3e1cd68d0a2841c",
-      "source_lines": 379,
-      "reader_sha256": "08d4a6f6cf54dad0ac85077b4731603c56e71b8a96786ef256885720fca417b9",
-      "reader_lines": 379,
+      "source_sha256": "22709c3909b3e96b34591e813cb8a3ae93cc0cc825d2d96d64f1878ae850e59c",
+      "source_lines": 380,
+      "reader_sha256": "a843f85d13940458bc1d72be30de752444268f7d0ad56bdf7cc0a16f06b91e46",
+      "reader_lines": 380,
       "summary": "standalone reader metadata export"
     },
     {

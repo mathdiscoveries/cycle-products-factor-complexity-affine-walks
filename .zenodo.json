@@ -169,6 +169,11 @@
       "identifier": "10.5281/zenodo.25275581",
       "relation": "references",
       "scheme": "doi"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/S0002-9939-1965-0174934-9",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ],
   "notes": "Unrefereed. Generated and checked by AI systems."

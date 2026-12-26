@@ -82,6 +82,7 @@ sources:
     authors:
       - "N. J. Fine"
       - "H. S. Wilf"
+    id: "https://doi.org/10.1090/S0002-9939-1965-0174934-9"
     type: paper
     location: "Proceedings of the American Mathematical Society 16 (1965), 109-114"
     relationship: adapts
