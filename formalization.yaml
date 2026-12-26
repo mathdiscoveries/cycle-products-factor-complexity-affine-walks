@@ -84,18 +84,18 @@ sources:
       - "H. S. Wilf"
     type: paper
     location: "Proceedings of the American Mathematical Society 16 (1965), 109-114"
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
-    note: "Two periods of a long enough word give their greatest common divisor as a period. The package uses the form in Mathlib, moved to intervals of a word."
+    note: "Two periods of a long enough word give their greatest common divisor as a period. PeriodOn.gcd in SyPeriods.lean adapts the form in Mathlib (List.HasPeriod.gcd) to intervals of a word of length at least p + q. This is Lemma 3.3(a), used in periodOn_glue for the gluing step of Lemma 5.5 on the way to Theorem A(a). The original text was not opened; the record was checked at Crossref."
   - title: "Ueber die Auflösung linearer Gleichungen mit reellen Coefficienten"
     authors:
       - "P. Gordan"
     id: "https://zbmath.org/2717805"
     type: paper
     location: "Mathematische Annalen 6 (1873), 23-28"
-    relationship: background
+    relationship: independently-proves
     author_endorsement: n/a
-    note: "Gordan's theorem of the alternative. The package proves the form over the rationals that it needs. Only the review at zbMATH was read."
+    note: "Gordan's theorem of the alternative, proved there for real coefficients by induction on the number of equations. The package proves the form over the rationals that it needs with its own induction on the rows: wt_gordan in WtGordan.lean and gordan_exclusive in WtCriterion.lean. wt_exists_pos_weights and wt_exists_weights in WtWeights.lean use it for Lemma 1.3, on the way to Theorem A(a) and Theorem A, and exists_rat_point in WtCriterion.lean for Lemma 1.2. The scanned original was read at its statement and the start of its proof."
   - title: "Superlinear complexity of the (3/2)^n steering word"
     authors:
       - "Ralf Stephan"
@@ -285,10 +285,10 @@ sources:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.24673248"
     type: paper
-    location: "Zenodo (2026)"
-    relationship: background
+    location: "Lemma 14 and Section 6.1; Zenodo (2026)"
+    relationship: adapts
     author_endorsement: n/a
-    note: "The last-digit maps and the coding by a residue modulo b/2 and parities for b = 2m with m odd."
+    note: "The last-digit maps and the coding by a residue modulo b/2 and parities for b = 2m with m odd. The package takes its digit graph from this coding and proves the coding again as Lemma 11.1 in LastDigit.lean (lastDigitMap_mod_half, mod_eq_of_mod_half, orbit_digits_eq, factorCount_orbitWalk_le), which theoremB and theoremB_decimal use. No file or theorem of that preprint's Lean library is used."
   - title: "Almost-Bounded Orbits in Natural Density for the Decimal Last-Digit Ouroboros Map (with a Lean 4 Formalization for Classical Collatz)"
     authors:
       - "Tyler B. Hughes"
