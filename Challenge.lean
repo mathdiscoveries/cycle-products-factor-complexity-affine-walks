@@ -10,9 +10,7 @@ public import Mathlib.Algebra.BigOperators.Group.Multiset.Defs
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.Data.List.Chain
 public import Mathlib.Data.Set.Card
-public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 public import Mathlib.Logic.Relation
-public import Mathlib.NumberTheory.Padics.PadicNorm
 public import Mathlib.Order.Filter.AtTopBot.Basic
 
 /-!
@@ -24,11 +22,9 @@ integers under a last-digit map `T_b` with `b ≥ 2` and `b ≡ 2 (mod 4)` is ev
 superlinear parity complexity, in general and for `b = 10`). The definitions are those of
 `CycleProductsFactorComplexityAffineWalks/Defs.lean`, word for word.
 
-Theorem A(b) is stated with no hypothesis. Theorem A, Theorem A(a) and the two forms of
-Theorem B take as hypotheses two published theorems that Mathlib does not contain:
-`SUnitFiniteness` (Theorem 1.1 of Evertse, Schlickewei and Schmidt (2002), for `ℚ`) and
-`SchlickeweiSubspace` (Schlickewei's `p`-adic Subspace Theorem over `ℚ`, Theorem 2.3 in Bilu's
-Bourbaki survey (2008), for rational coefficients). The proofs here are placeholders.
+The proof of Theorem A(a) uses two published results proved in `Published.lean`,
+the finiteness theorem for rational `S`-unit equations and Schlickewei's `p`-adic Subspace
+Theorem for rational forms. The proofs here are placeholders.
 -/
 
 @[expose] public section
@@ -131,54 +127,19 @@ is finite and `Set.ncard` counts it. -/
 noncomputable def parityComplexity (b x₀ n : ℕ) : ℕ :=
   Set.ncard (Set.range fun t : ℕ => fun i : Fin n => (lastDigitMap b)^[t + i.val] x₀ % 2)
 
-/-- Finiteness of nondegenerate solutions of `S`-unit equations over `ℚ`, the published theorem
-taken as an input. For every finite set `S` of natural numbers, every `n` and all nonzero
-rationals `a 0, …, a (n - 1)`, there are only finitely many tuples `u` of rationals such that
-each `u i` is nonzero and every prime dividing its numerator or its denominator lies in `S`
-(that is, `u i` is an `S`-unit), `∑ a i * u i = 1`, and no subsum `∑_{i ∈ I} a i * u i` over a
-nonempty set `I` of indices vanishes. This is the case `K = ℚ`, `Γ = (S-units)ⁿ` (a group of
-finite rank) of Theorem 1.1 of Evertse, Schlickewei and Schmidt (2002), which bounds the number
-of such solutions by `exp ((6n)^(3n) (r + 1))` for a group `Γ` of rank `r`. -/
-def SUnitFiniteness : Prop :=
-  ∀ (S : Finset ℕ) (n : ℕ) (a : Fin n → ℚ), (∀ i, a i ≠ 0) →
-    {u : Fin n → ℚ | (∀ i, u i ≠ 0 ∧
-        ∀ p : ℕ, p.Prime → p ∣ (u i).num.natAbs ∨ p ∣ (u i).den → p ∈ S) ∧
-      ∑ i, a i * u i = 1 ∧ ∀ I : Finset (Fin n), I.Nonempty → ∑ i ∈ I, a i * u i ≠ 0}.Finite
-
-/-- Schlickewei's `p`-adic Subspace Theorem over `ℚ`, the published theorem taken as an input,
-for linear forms with rational coefficients. Let `S` be a finite set of primes and `m ≥ 2`. At
-the infinite place take `m` linearly independent linear forms `L₀ i (X) = ∑ⱼ L₀ i j * Xⱼ`, and at
-each `p ∈ S` take `m` linearly independent linear forms `L p i`. Then for every real `ε > 0` the
-nonzero integer vectors `x ∈ ℤᵐ` with
-`∏ᵢ |L₀ i (x)| * ∏_{p ∈ S} ∏ᵢ |L p i (x)|_p ≤ (maxⱼ |xⱼ|) ^ (-ε)`
-lie in the union of finitely many proper `ℚ`-linear subspaces of `ℚᵐ`. Here `|·|_p` is the
-`p`-adic absolute value `padicNorm p`. -/
-def SchlickeweiSubspace : Prop :=
-  ∀ (S : Finset ℕ), (∀ p ∈ S, p.Prime) → ∀ m : ℕ, 2 ≤ m →
-    ∀ (L₀ : Fin m → Fin m → ℚ) (L : ℕ → Fin m → Fin m → ℚ),
-      LinearIndependent ℚ L₀ → (∀ p ∈ S, LinearIndependent ℚ (L p)) →
-      ∀ ε : ℝ, 0 < ε →
-        ∃ T : Finset (Submodule ℚ (Fin m → ℚ)), (∀ U ∈ T, U ≠ ⊤) ∧
-          ∀ x : Fin m → ℤ, x ≠ 0 →
-            (∏ i, |((∑ j, L₀ i j * (x j : ℚ) : ℚ) : ℝ)|) *
-                ∏ p ∈ S, ∏ i, ((padicNorm p (∑ j, L p i j * (x j : ℚ)) : ℚ) : ℝ) ≤
-              ((Finset.univ.sup fun j => (x j).natAbs : ℕ) : ℝ) ^ (-ε) →
-            ∃ U ∈ T, (fun j => (x j : ℚ)) ∈ U
-
 open Filter
 
 /-! ## Statements -/
 
-/-- **Theorem A**, as one statement, for every finite directed multigraph `G` with positive
-rational slopes (loops and parallel edges allowed, strong connectivity not assumed), given the
-two published theorems `SUnitFiniteness` and `SchlickeweiSubspace`. First, conditions (I) and
-(II) are equivalent. Second, if (I) fails there are reals `A ≥ 1` and `B ≥ 1` such that, for all
-integers `K ≥ 2` and `n ≥ K`, some walk `W` of length `K * n` carries states `x 0, …, x (K * n)`
-for the zero translations that are natural numbers with `x 0 ≤ 2 ^ (B * n)` and
-`x i ≥ 2 ^ n` for every `0 ≤ i ≤ K * n` (so all of them are positive integers), and
-`W` has at most `A * n` distinct factors of length `n`; and condition (II) fails for the zero
-translations, these `A` and `B`, and `η = 1`. -/
-theorem theoremA.{u, v} (hSU : SUnitFiniteness) (hST : SchlickeweiSubspace)
+/-- **Theorem A**, as one statement, for every finite directed multigraph `G` with positive rational
+slopes (loops and parallel edges allowed, strong connectivity not assumed). First, conditions (I)
+and (II) are equivalent. Second, if (I) fails there are reals `A ≥ 1` and `B ≥ 1` such that, for all
+integers `K ≥ 2` and `n ≥ K`, some walk `W` of length `K * n` carries states `x 0, …, x (K * n)` for
+the zero translations that are natural numbers with `x 0 ≤ 2 ^ (B * n)` and `x i ≥ 2 ^ n` for every
+`0 ≤ i ≤ K * n` (so all of them are positive integers), and `W` has at most `A * n` distinct factors
+of length `n`; and condition (II) fails for the zero translations, these `A` and `B`, and `η = 1`.
+-/
+theorem theoremA.{u, v}
     {V : Type u} {E : Type v} [Fintype V] [Fintype E] [DecidableEq E]
     (G : SlopeGraph.{u, v} V E) :
     (G.CondI ↔ G.CondII) ∧
@@ -193,9 +154,9 @@ theorem theoremA.{u, v} (hSU : SUnitFiniteness) (hST : SchlickeweiSubspace)
   sorry
 
 /-- **Theorem A(a)**: for every finite directed multigraph `G` with positive rational slopes,
-given the two published theorems `SUnitFiniteness` and `SchlickeweiSubspace`, condition (I)
-implies condition (II). -/
-theorem theoremA_a.{u, v} (hSU : SUnitFiniteness) (hST : SchlickeweiSubspace)
+condition (I) implies condition (II). The two published theorems it rests on,
+`SUnitFiniteness` and `SchlickeweiSubspace`, are proved in `Published.lean`. -/
+theorem theoremA_a.{u, v}
     {V : Type u} {E : Type v} [Fintype V] [Fintype E] [DecidableEq E]
     (G : SlopeGraph.{u, v} V E) :
     G.CondI → G.CondII := by
@@ -220,22 +181,21 @@ theorem theoremA_b.{u, v} {V : Type u} {E : Type v} [Fintype V] [Fintype E] [Dec
       ¬ G.CondIIAt (fun _ => 0) A B 1 := by
   sorry
 
-/-- **Theorem B**, given the two published theorems `SUnitFiniteness` and `SchlickeweiSubspace`:
-for every integer `b ≥ 2` with `b ≡ 2 (mod 4)` and every positive integer `x₀`, either
-the `T_b`-orbit of `x₀` is eventually periodic (`T_b^[t] x₀ = T_b^[t'] x₀` for some `t < t'`), or
-the number `P(n)` of distinct length-`n` words of its parity word satisfies `P(n) / n → ∞`. -/
-theorem theoremB (hSU : SUnitFiniteness) (hST : SchlickeweiSubspace)
+/-- **Theorem B**: for every integer `b ≥ 2` with `b ≡ 2 (mod 4)` and every positive integer `x₀`,
+either the `T_b`-orbit of `x₀` is eventually periodic (`T_b^[t] x₀ = T_b^[t'] x₀` for some
+`t < t'`), or the number `P(n)` of distinct length-`n` words of its parity word satisfies
+`P(n) / n → ∞`. -/
+theorem theoremB
     (b x₀ : ℕ) (hb : b % 4 = 2) (hx : 0 < x₀) :
     (∃ t t' : ℕ, t < t' ∧ (lastDigitMap b)^[t] x₀ = (lastDigitMap b)^[t'] x₀) ∨
       Tendsto (fun n : ℕ => (parityComplexity b x₀ n : ℝ) / (n : ℝ)) atTop atTop := by
   sorry
 
-/-- **Theorem B for the decimal map `T_10`**, given the two published theorems `SUnitFiniteness`
-and `SchlickeweiSubspace`: for every positive integer `x₀`, either the `T_10`-orbit of `x₀` is
-eventually periodic, or the number `P(n)` of distinct length-`n` words of its parity word
-satisfies `P(n) / n → ∞`. This covers every orbit, among them those that pass infinitely often
-between multiples of `5` and states congruent to `1` modulo `5`. -/
-theorem theoremB_decimal (hSU : SUnitFiniteness) (hST : SchlickeweiSubspace)
+/-- **Theorem B for the decimal map `T_10`**: for every positive integer `x₀`, either the
+`T_10`-orbit of `x₀` is eventually periodic, or the number `P(n)` of distinct length-`n` words of
+its parity word satisfies `P(n) / n → ∞`. This covers every orbit, among them those that pass
+infinitely often between multiples of `5` and states congruent to `1` modulo `5`. -/
+theorem theoremB_decimal
     (x₀ : ℕ) (hx : 0 < x₀) :
     (∃ t t' : ℕ, t < t' ∧ (lastDigitMap 10)^[t] x₀ = (lastDigitMap 10)^[t'] x₀) ∨
       Tendsto (fun n : ℕ => (parityComplexity 10 x₀ n : ℝ) / (n : ℝ)) atTop atTop := by

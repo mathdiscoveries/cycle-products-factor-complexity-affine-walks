@@ -22,10 +22,11 @@ A finite directed multigraph whose edges carry positive rational slopes, its wal
 cycles, strongly connected components and states, the number of distinct factors of a word,
 the cycle condition (I) and the complexity condition (II); the last-digit maps `T_b` and the
 number of parity factors of their orbits; and the two published theorems that the proof of
-Theorem A(a) takes as inputs (finiteness for `S`-unit equations over `ℚ` and Schlickewei's
+Theorem A(a) uses (finiteness for `S`-unit equations over `ℚ` and Schlickewei's
 `p`-adic Subspace Theorem over `ℚ`), each as a parameterless proposition.
 
-These definitions are copied word for word into `Challenge.lean`.
+The definitions through `parityComplexity` are copied word for word into `Challenge.lean`.
+The remaining two propositions are proved in `Published.lean`.
 -/
 
 @[expose] public section
@@ -128,8 +129,8 @@ is finite and `Set.ncard` counts it. -/
 noncomputable def parityComplexity (b x₀ n : ℕ) : ℕ :=
   Set.ncard (Set.range fun t : ℕ => fun i : Fin n => (lastDigitMap b)^[t + i.val] x₀ % 2)
 
-/-- Finiteness of nondegenerate solutions of `S`-unit equations over `ℚ`, the published theorem
-taken as an input. For every finite set `S` of natural numbers, every `n` and all nonzero
+/-- Finiteness of nondegenerate solutions of `S`-unit equations over `ℚ`, proved as
+`sUnitFiniteness`. For every finite set `S` of natural numbers, every `n` and all nonzero
 rationals `a 0, …, a (n - 1)`, there are only finitely many tuples `u` of rationals such that
 each `u i` is nonzero and every prime dividing its numerator or its denominator lies in `S`
 (that is, `u i` is an `S`-unit), `∑ a i * u i = 1`, and no subsum `∑_{i ∈ I} a i * u i` over a
@@ -142,7 +143,7 @@ def SUnitFiniteness : Prop :=
         ∀ p : ℕ, p.Prime → p ∣ (u i).num.natAbs ∨ p ∣ (u i).den → p ∈ S) ∧
       ∑ i, a i * u i = 1 ∧ ∀ I : Finset (Fin n), I.Nonempty → ∑ i ∈ I, a i * u i ≠ 0}.Finite
 
-/-- Schlickewei's `p`-adic Subspace Theorem over `ℚ`, the published theorem taken as an input,
+/-- Schlickewei's `p`-adic Subspace Theorem over `ℚ`, proved as `schlickeweiSubspace`,
 for linear forms with rational coefficients. Let `S` be a finite set of primes and `m ≥ 2`. At
 the infinite place take `m` linearly independent linear forms `L₀ i (X) = ∑ⱼ L₀ i j * Xⱼ`, and at
 each `p ∈ S` take `m` linearly independent linear forms `L p i`. Then for every real `ε > 0` the

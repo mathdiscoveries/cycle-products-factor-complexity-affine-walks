@@ -6,7 +6,7 @@
     }
   ],
   "title": "Integer cycle products decide superlinear factor complexity of affine walks on finite directed graphs with positive rational slopes",
-  "description": "Let G be a finite directed multigraph whose edges carry positive rational slopes. Condition (I) says that no strongly connected component contains a nonempty multiset of simple cycles whose product of slopes is an integer. Condition (II) asks, for all rational translations, A>0, B>=1, 0<eta<=1, for some integer K>=2 such that for all large n every length-Kn walk with affine states |x_0|<=2^(Bn), |x_i|>=2^(eta*n), den(x_i)<=2^(Bn) has more than An distinct length-n factors. Theorem A states that (I) and (II) are equivalent. If (I) fails, explicit walks with integer states have at most An factors. Theorem B: for integers b>=2, b=2 mod 4, including 10, every positive integer orbit of the last-digit map T_b is eventually periodic or has parity complexity P(n) with P(n)/n -> infinity. Lean proves 5 of 5 compared statements. The direction from (I) to (II), and with it Theorem B, assumes two published theorems that Mathlib lacks: the finiteness theorem for S-unit equations and Schlickewei's p-adic Subspace Theorem. The other direction assumes neither. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/cycle-products-factor-complexity-affine-walks",
+  "description": "Let G be a finite directed multigraph whose edges carry positive rational slopes. Condition (I) says that no strongly connected component contains a nonempty multiset of simple cycles whose product of slopes is an integer. Condition (II) asks, for all rational translations, A>0, B>=1, 0<eta<=1, for some integer K>=2 such that for all large n every length-Kn walk with affine states |x_0|<=2^(Bn), |x_i|>=2^(eta*n), den(x_i)<=2^(Bn) has more than An distinct length-n factors. Theorem A states that (I) and (II) are equivalent. If (I) fails, explicit walks with integer states have at most An factors. Theorem B: for integers b>=2, b=2 mod 4, including 10, every positive integer orbit of the last-digit map T_b is eventually periodic or has parity complexity P(n) with P(n)/n -> infinity. Lean proves 5 of 5 compared statements. The direction from (I) to (II), and with it Theorem B, uses the S-unit equation theorem and Schlickewei's p-adic Subspace Theorem, proved in Lean by Ralf Stephan's Subspace-Theorems library, included here. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/cycle-products-factor-complexity-affine-walks",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -171,9 +171,174 @@
       "scheme": "doi"
     },
     {
-      "identifier": "https://doi.org/10.1090/S0002-9939-1965-0174934-9",
+      "identifier": "https://www.numdam.org/item/CM_1984__53_2_225_0/",
       "relation": "references",
-      "resource_type": "publication-article"
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1007/BF01220404",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1017/CBO9780511542879",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/S0002-9939-1965-0174934-9",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://encyclopediaofmath.org/wiki/Cauchy_Binet_formula",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1007/978-3-642-62035-5",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/978-3-540-38645-2",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/978-1-4612-3464-7_31",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BFb0072989",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/978-1-4612-1210-2",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/978-1-4419-8489-0",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1017/CBO9781316160749",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.13140/RG.2.2.15019.20008",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://annals.math.princeton.edu/1967/85-3/p04",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://annals.math.princeton.edu/1972/96-3/p06",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1007/BF01533775",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF02392334",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01393823",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s00605-003-0047-0",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01294863",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://msp.org/pjm/1979/83-2/pjm-v83-n2-p24-s.pdf",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://acta.bibl.u-szeged.hu/14411/",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1007/BF01456849",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01456721",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1515/crll.1996.475.167",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1307/mmj/1029005160",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.4064/aa-74-1-67-80",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://www.numdam.org/item/CM_1996__101_3_225_0/",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1515/crll.2002.060",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://kconrad.math.uconn.edu/blurbs/gradnumthy/ostrowskinumbfield.pdf",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1016/j.crma.2004.04.012",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1112/S0025579300000644",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1112/S0025579300001339",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1017/S144678870003336X",
+      "relation": "references",
+      "scheme": "doi"
     }
   ],
   "notes": "Unrefereed. Generated and checked by AI systems."

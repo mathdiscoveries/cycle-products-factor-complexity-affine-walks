@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Integer cycle products decide superlinear factor complexity of affine walks on finite directed graphs with positive rational slopes"
-  description: "Let G be a finite directed multigraph whose edges carry positive rational slopes. Condition (I) says that no strongly connected component contains a nonempty multiset of simple cycles whose product of slopes is an integer. Condition (II) asks, for all rational translations, A>0, B>=1, 0<eta<=1, for some integer K>=2 such that for all large n every length-Kn walk with affine states |x_0|<=2^(Bn), |x_i|>=2^(eta*n), den(x_i)<=2^(Bn) has more than An distinct length-n factors. Theorem A states that (I) and (II) are equivalent. If (I) fails, explicit walks with integer states have at most An factors. Theorem B: for integers b>=2, b=2 mod 4, including 10, every positive integer orbit of the last-digit map T_b is eventually periodic or has parity complexity P(n) with P(n)/n -> infinity. Lean proves 5 of 5 compared statements. The direction from (I) to (II), and with it Theorem B, assumes two published theorems that Mathlib lacks: the finiteness theorem for S-unit equations and Schlickewei's p-adic Subspace Theorem. The other direction assumes neither. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/cycle-products-factor-complexity-affine-walks"
+  description: "Let G be a finite directed multigraph whose edges carry positive rational slopes. Condition (I) says that no strongly connected component contains a nonempty multiset of simple cycles whose product of slopes is an integer. Condition (II) asks, for all rational translations, A>0, B>=1, 0<eta<=1, for some integer K>=2 such that for all large n every length-Kn walk with affine states |x_0|<=2^(Bn), |x_i|>=2^(eta*n), den(x_i)<=2^(Bn) has more than An distinct length-n factors. Theorem A states that (I) and (II) are equivalent. If (I) fails, explicit walks with integer states have at most An factors. Theorem B: for integers b>=2, b=2 mod 4, including 10, every positive integer orbit of the last-digit map T_b is eventually periodic or has parity complexity P(n) with P(n)/n -> infinity. Lean proves 5 of 5 compared statements. The direction from (I) to (II), and with it Theorem B, uses the S-unit equation theorem and Schlickewei's p-adic Subspace Theorem, proved in Lean by Ralf Stephan's Subspace-Theorems library, included here. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/cycle-products-factor-complexity-affine-walks"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -32,52 +32,56 @@ sources:
     id: "https://arxiv.org/abs/math/0409604"
     type: paper
     location: "Theorem 1.1; Annals of Mathematics 155 (2002), 807-836"
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
-    note: "The finiteness of nondegenerate solutions of a linear equation in a group of finite rank. The case of S-units of the rationals is the hypothesis SUnitFiniteness."
+    note: "sUnitFiniteness obtains the qualitative rational S-unit case of Theorem 1.1 from NumberField.finite_setOf_sum_mem_eq_one. The numerical bound is outside its conclusion. The finiteness of nondegenerate solutions of a linear equation in a group of finite rank. The case of S-units of the rationals is the statement SUnitFiniteness, proved in Published.lean."
   - title: "On sums of S-units and linear recurrences"
     authors:
       - "Jan-Hendrik Evertse"
+    id: "https://www.numdam.org/item/CM_1984__53_2_225_0/"
     type: paper
     location: "Compositio Mathematica 53 (1984), 225-244"
-    relationship: background
+    relationship: formalizes
     author_endorsement: n/a
-    note: "The finiteness theorem for nondegenerate S-unit equations over number fields. The package states its case for the rationals as SUnitFiniteness. Cited from the written proof; not read."
-  - title: "The growth conditions for recurrence sequences"
+    note: "NumberField.finite_setOf_sum_unit_eq_one proves the number-field finiteness result, specialized in sUnitFiniteness. The finiteness theorem for nondegenerate S-unit equations over number fields. The package states its case for the rationals as SUnitFiniteness. Cited from the written proof; not read."
+  - title: "Additive relations in fields"
     authors:
       - "Alfred J. van der Poorten"
       - "Hans Peter Schlickewei"
-    type: other
-    location: "Macquarie University Mathematics Report 82-0041 (1982)"
-    relationship: background
+    id: "https://doi.org/10.1017/S144678870003336X"
+    type: paper
+    location: "Journal of the Australian Mathematical Society (Series A) 51 (1991), 154–170"
+    relationship: formalizes
     author_endorsement: n/a
-    note: "Proves the same finiteness theorem independently of Evertse. Cited from the written proof; not read."
+    note: "NumberField.finite_setOf_sum_unit_eq_one proves the nondegenerate S-unit finiteness result used in sUnitFiniteness. The authors identify this as the first part of their revision of The growth conditions for recurrence sequences, Macquarie University Mathematics Report 82-0041 (1982), which outlined their independent proof. The 1982 report is cited from the written proof and was not read."
   - title: "The many faces of the Subspace Theorem (after Adamczewski, Bugeaud, Corvaja, Zannier...)"
     authors:
       - "Yuri F. Bilu"
     id: "https://arxiv.org/abs/0907.2098"
     type: paper
     location: "Theorems 2.3 and 2.5; Séminaire Bourbaki, Exposé 967, Astérisque 317 (2008), 1-38"
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
-    note: "States Schlickewei's p-adic Subspace Theorem. Its form for rational linear forms and integer vectors is the hypothesis SchlickeweiSubspace."
+    note: "schlickeweiSubspace obtains the rational coefficient case of Theorem 2.3 via the number-field theorem. States Schlickewei's p-adic Subspace Theorem. Its form for rational linear forms and integer vectors is the statement SchlickeweiSubspace, proved in Published.lean."
   - title: "The p-adic Thue-Siegel-Roth-Schmidt theorem"
     authors:
       - "Hans Peter Schlickewei"
+    id: "https://doi.org/10.1007/BF01220404"
     type: paper
     location: "Archiv der Mathematik 29 (1977), 267-270"
-    relationship: background
+    relationship: formalizes
     author_endorsement: n/a
-    note: "The p-adic Subspace Theorem. The package states its form for rational linear forms and integer vectors as SchlickeweiSubspace. Cited from Bilu's survey; not read."
+    note: "The vendored NumberField.exists_finset_submodule_of_approxProd_le_extension treats the finite-place extension used to prove schlickeweiSubspace. The p-adic Subspace Theorem. The package states its form for rational linear forms and integer vectors as SchlickeweiSubspace. Cited from Bilu's survey; not read."
   - title: "Heights in Diophantine Geometry"
     authors:
       - "Enrico Bombieri"
       - "Walter Gubler"
+    id: "https://doi.org/10.1017/CBO9780511542879"
     type: book
     location: "Chapter 7; Cambridge University Press (2006)"
-    relationship: background
+    relationship: formalizes
     author_endorsement: n/a
-    note: "Contains a proof of the Subspace Theorem with finitely many places. Cited from the written proof; not read."
+    note: "NumberField.exists_finset_submodule_of_integer_of_affineProd_le proves Corollary 7.2.5, used in schlickeweiSubspace. NumberField.finite_setOf_sum_unit_eq_one proves the unit equation result of Theorem 7.4.2. Contains a proof of the Subspace Theorem with finitely many places. Cited from the written proof; not read."
   - title: "Uniqueness theorems for periodic functions"
     authors:
       - "N. J. Fine"
@@ -149,9 +153,9 @@ sources:
     id: "https://annals.math.princeton.edu/wp-content/uploads/annals-v165-n2-p04.pdf"
     type: paper
     location: "Theorem 1; Annals of Mathematics 165 (2007), 547-565"
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
-    note: "Superlinear complexity of the digits of an irrational algebraic number, from the Subspace Theorem. The proof of Theorem A(a) also rests on the Subspace Theorem."
+    note: "The vendored Real.exists_finset_submodule_of_repetition treats the three forms in the Subspace Theorem step of Section 4. Superlinear complexity of the digits of an irrational algebraic number, from the Subspace Theorem. The proof of Theorem A(a) also rests on the Subspace Theorem."
 
   - title: "On integer sequences generated by linear maps"
     authors:
@@ -308,6 +312,268 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "Descent counts and cycles in bases four and ten."
+  - title: "The Cauchy-Binet identity (1812)"
+    authors:
+      - "Augustin-Louis Cauchy"
+      - "Jacques Philippe Marie Binet"
+    id: "https://encyclopediaofmath.org/wiki/Cauchy_Binet_formula"
+    type: other
+    location: "Cauchy (1812) and Binet (1812), linked via the Encyclopedia of Mathematics"
+    relationship: formalizes
+    author_endorsement: n/a
+    note: "Matrix.det_mul_eq_sum_det_submatrix proves the determinant identity. Cited in the copied files of Subspace-Theorems; not read."
+  - title: "An Introduction to the Geometry of Numbers"
+    authors:
+      - "John William Scott Cassels"
+    id: "https://doi.org/10.1007/978-3-642-62035-5"
+    type: book
+    location: "Chapters III, V and VIII; Springer (1959)"
+    relationship: formalizes
+    author_endorsement: n/a
+    note: "ZLattice.exists_basis_mem_smul_successiveMinimum gives the basis bound of Chapter V, Lemma 8. Cited in the copied files of Subspace-Theorems; not read."
+  - title: "Diophantine Approximation"
+    authors:
+      - "Wolfgang M. Schmidt"
+    id: "https://doi.org/10.1007/978-3-540-38645-2"
+    type: book
+    location: "Chapter I, Lemma 8A; Lecture Notes in Mathematics 785, Springer (1980)"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "ArithmeticHeights/Nonarchimedean.lean cites Lemma 8A for the height inequalities treated locally in exteriorPower.iSup_plucker_append_append_mul_le. Cited in the copied files of Subspace-Theorems; not read."
+  - title: "Inequalities for heights of algebraic subspaces and the Thue-Siegel principle"
+    authors:
+      - "Thomas Struppeck"
+      - "Jeffrey D. Vaaler"
+    id: "https://doi.org/10.1007/978-1-4612-3464-7_31"
+    type: paper
+    location: "Analytic Number Theory (Allerton Park, 1989), Birkhäuser (1990), 493-528"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "NumberField.FinitePlace.iSup_plucker_append_mul_le treats the finite-place inequality for the Plücker coordinates of stacked families. Cited in the copied files of Subspace-Theorems; not read."
+  - title: "Diophantine Approximations and Value Distribution Theory"
+    authors:
+      - "Paul Vojta"
+    id: "https://doi.org/10.1007/BFb0072989"
+    type: book
+    location: "Lecture Notes in Mathematics 1239, Springer (1987)"
+    relationship: formalizes
+    author_endorsement: n/a
+    note: "NumberField.exists_finset_submodule_of_generalProd_le proves Vojta’s refinement for forms in general position. Cited in the copied files of Subspace-Theorems; not read."
+  - title: "Diophantine Geometry: An Introduction"
+    authors:
+      - "Marc Hindry"
+      - "Joseph H. Silverman"
+    id: "https://doi.org/10.1007/978-1-4612-1210-2"
+    type: book
+    location: "Sections B.2, B.7 and D.4; Graduate Texts in Mathematics 201, Springer (2000)"
+    relationship: formalizes
+    author_endorsement: n/a
+    note: "Projectivization.finite_setOfPred_mulHeight_le treats the fixed-field Northcott bound of Theorem B.2.3. Cited in the copied files of Subspace-Theorems; not read."
+  - title: "Advanced Topics in Computational Number Theory"
+    authors:
+      - "Henri Cohen"
+    id: "https://doi.org/10.1007/978-1-4419-8489-0"
+    type: book
+    location: "Section 1.2; Springer (2000)"
+    relationship: background
+    author_endorsement: n/a
+    note: "The pseudo-basis terminology of Section 1.2 is used in ArithmeticHeights/PseudoBasis.lean. Cited in the copied files of Subspace-Theorems; not read."
+  - title: "Unit Equations in Diophantine Number Theory"
+    authors:
+      - "Jan-Hendrik Evertse"
+      - "Kálmán Győry"
+    id: "https://doi.org/10.1017/CBO9781316160749"
+    type: book
+    location: "Chapters 4 and 6; Cambridge University Press (2015)"
+    relationship: formalizes
+    author_endorsement: n/a
+    note: "NumberField.finite_setOf_unit_add_unit_eq_one and NumberField.finite_setOf_sum_unit_eq_one treat the two-variable and several-variable unit equations. Cited in the copied files of Subspace-Theorems; not read."
+  - title: "Line counts and a census for the exceptions to ||(3/2)^n|| >= (3/4)^n, with an application to Waring's problem"
+    authors:
+      - "Ralf Stephan"
+    id: "https://doi.org/10.13140/RG.2.2.15019.20008"
+    type: paper
+    location: "Section 7.3; preprint (2026), doi:10.13140/RG.2.2.15019.20008"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "NumberField.subspace_key_inequality uses the place-by-place pattern of Section 7.3. Cited in the copied files of Subspace-Theorems; not read."
+  - title: "On heights of algebraic subspaces and diophantine approximations"
+    authors:
+      - "Wolfgang M. Schmidt"
+    id: "https://annals.math.princeton.edu/1967/85-3/p04"
+    type: paper
+    location: "Annals of Mathematics 85 (1967), 430–472, Section 3, Theorem 1"
+    relationship: formalizes
+    author_endorsement: n/a
+    note: "Submodule.covolume_mixedLattice proves the covolume identity in the real and imaginary part embedding."
+  - title: "Norm form equations"
+    authors:
+      - "Wolfgang M. Schmidt"
+    id: "https://annals.math.princeton.edu/1972/96-3/p06"
+    type: paper
+    location: "Annals of Mathematics 96 (1972), 526–551"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "NumberField.exists_finset_submodule_of_approxProd_le_extension extends the archimedean Subspace Theorem to several places."
+  - title: "Simultaneous approximation to algebraic numbers by elements of a number field"
+    authors:
+      - "Wolfgang M. Schmidt"
+    id: "https://doi.org/10.1007/BF01533775"
+    type: paper
+    location: "Monatshefte für Mathematik 79 (1975), 55–66"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Complex.exists_finset_submodule_of_prod_norm_le treats the Subspace Theorem step in simultaneous approximation."
+  - title: "Simultaneous approximation to algebraic numbers by rationals"
+    authors:
+      - "Wolfgang M. Schmidt"
+    id: "https://doi.org/10.1007/BF02392334"
+    type: paper
+    location: "Acta Mathematica 125 (1970), 189–201"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Complex.exists_finset_submodule_of_norm_sum_mul_prod_le and Complex.exists_finset_submodule_of_abs_mul_prod_norm_le give the Subspace Theorem step for its two systems of linear forms. Cited in the copied files of Subspace-Theorems; not read."
+  - title: "On Siegel's lemma"
+    authors:
+      - "Enrico Bombieri"
+      - "Jeffrey D. Vaaler"
+    id: "https://doi.org/10.1007/BF01393823"
+    type: paper
+    location: "Inventiones Mathematicae 73 (1983), 11–32, Theorem 8"
+    relationship: formalizes
+    author_endorsement: n/a
+    note: "NumberField.exists_basis_ker_prod_absMulHeight_le' gives the number-field basis bound at the Bombieri–Vaaler constant."
+  - title: "The best constant in Siegel's lemma"
+    authors:
+      - "Jeffrey D. Vaaler"
+    id: "https://doi.org/10.1007/s00605-003-0047-0"
+    type: paper
+    location: "Monatshefte für Mathematik 140 (2003), 71–89, (1.4)"
+    relationship: background
+    author_endorsement: n/a
+    note: "ArithmeticHeights/BombieriVaalerMaxNorm.lean compares constants and the role of cube slicing."
+  - title: "A note on Siegel's lemma over number fields"
+    authors:
+      - "Damien Roy"
+      - "Jeffrey Lin Thunder"
+    id: "https://doi.org/10.1007/BF01294863"
+    type: paper
+    location: "Monatshefte für Mathematik 120 (1995), 307–318"
+    relationship: background
+    author_endorsement: n/a
+    note: "ArithmeticHeights/BombieriVaalerMaxNorm.lean cites the need for discriminant dependence."
+  - title: "A geometric inequality with applications to linear forms"
+    authors:
+      - "Jeffrey D. Vaaler"
+    id: "https://msp.org/pjm/1979/83-2/pjm-v83-n2-p24-s.pdf"
+    type: paper
+    location: "Pacific Journal of Mathematics 83 (1979), 543–553"
+    relationship: formalizes
+    author_endorsement: n/a
+    note: "two_pow_finrank_le_volume_inter_cube proves the cube section bound."
+  - title: "On logarithmic concave measures and functions"
+    authors:
+      - "András Prékopa"
+    id: "https://acta.bibl.u-szeged.hu/14411/"
+    type: paper
+    location: "Acta Scientiarum Mathematicarum 34 (1973), Theorem 3"
+    relationship: formalizes
+    author_endorsement: n/a
+    note: "hasPrekopaLeindler_euclideanSpace gives the integral inequality used for log-concavity."
+  - title: "Rechteckige Systeme und Moduln in algebraischen Zahlkörpern"
+    authors:
+      - "Ernst Steinitz"
+    id: "https://doi.org/10.1007/BF01456849"
+    type: paper
+    location: "Mathematische Annalen 71 (1911), 328–354 and 72 (1912), 297–345 (doi:10.1007/BF01456721)"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Submodule.exists_pseudoBasis gives the decomposition used in the number-field lattice construction."
+  - title: "An adelic Minkowski-Hlawka theorem and an application to Siegel's lemma"
+    authors:
+      - "Jeffrey Lin Thunder"
+    id: "https://doi.org/10.1515/crll.1996.475.167"
+    type: paper
+    location: "Journal für die reine und angewandte Mathematik 475 (1996), 167–185"
+    relationship: background
+    author_endorsement: n/a
+    note: "ArithmeticHeights/NumberFieldLattice.lean compares embeddings for the covolume identity."
+  - title: "Siegel's lemma for function fields"
+    authors:
+      - "Jeffrey Lin Thunder"
+    id: "https://doi.org/10.1307/mmj/1029005160"
+    type: paper
+    location: "Michigan Mathematical Journal 42 (1995), 147–162"
+    relationship: background
+    author_endorsement: n/a
+    note: "ArithmeticHeights/NumberFieldLattice.lean cites a different embedding convention."
+  - title: "Bounds for the solutions of unit equations"
+    authors:
+      - "Yann Bugeaud"
+      - "Kálmán Győry"
+    id: "https://doi.org/10.4064/aa-74-1-67-80"
+    type: paper
+    location: "Acta Arithmetica 74 (1996), 67–80"
+    relationship: background
+    author_endorsement: n/a
+    note: "ArithmeticHeights/MinimaBasis.lean mentions an application of the basis bound to fundamental units."
+  - title: "An improvement of the quantitative subspace theorem"
+    authors:
+      - "Jan-Hendrik Evertse"
+    id: "https://www.numdam.org/item/CM_1996__101_3_225_0/"
+    type: paper
+    location: "Compositio Mathematica 101 (1996), 225–311, Lemma 18"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "NumberField.finite_minimaGridSet uses rounding of the successive minima."
+  - title: "A quantitative version of the Absolute Subspace Theorem"
+    authors:
+      - "Jan-Hendrik Evertse"
+      - "Hans Peter Schlickewei"
+    id: "https://doi.org/10.1515/crll.2002.060"
+    type: paper
+    location: "Journal für die reine und angewandte Mathematik 548 (2002), 21–127, Section 9 and Lemmas 17.2 and 18.1"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "NumberField.exists_finset_submodule_forall_approxDomain_subset uses a parametric formulation. The proof in MinimaGrid.lean uses rounding at one place."
+  - title: "Ostrowski for number fields"
+    authors:
+      - "Keith Conrad"
+    id: "https://kconrad.math.uconn.edu/blurbs/gradnumthy/ostrowskinumbfield.pdf"
+    type: other
+    location: "Expository notes on absolute values"
+    relationship: formalizes
+    author_endorsement: n/a
+    note: "AbsoluteValue.exists_heightOneSpectrum_rpow_eq treats nonarchimedean absolute values bounded by one on the ring of integers and strictly below one on some nonzero integer of the field."
+  - title: "Sur la complexité des nombres algébriques"
+    authors:
+      - "Boris Adamczewski"
+      - "Yann Bugeaud"
+      - "Florian Luca"
+    id: "https://doi.org/10.1016/j.crma.2004.04.012"
+    type: paper
+    location: "Comptes Rendus Mathématique 339 (2004), 11–14"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Real.exists_finset_submodule_of_repetition treats the three linear forms in the repetition argument."
+  - title: "Rational approximations to algebraic numbers"
+    authors:
+      - "Klaus Friedrich Roth"
+    id: "https://doi.org/10.1112/S0025579300000644"
+    type: paper
+    location: "Mathematika 2 (1955), 1–20"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "NumberField.finite_setOf_prod_min_one_le treats a number-field version of the approximation theorem."
+  - title: "The p-adic generalization of the Thue-Siegel-Roth theorem"
+    authors:
+      - "D. Ridout"
+    id: "https://doi.org/10.1112/S0025579300001339"
+    type: paper
+    location: "Mathematika 5 (1958)"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "NumberField.finite_setOf_prod_min_one_le allows approximation at several places over number fields."
 
 lean:
   version: "leanprover/lean4:v4.35.0"
@@ -331,6 +597,15 @@ verification:
   disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
 
 related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4/pull/41606"
+    relationship: adapts
+    note: "ArithmeticHeights/Extension.lean credits tb65536 for the statements and names comparing heights across field extensions, including NumberField.mulHeight_pow_finrank."
+  - id: "https://github.com/leanprover-community/mathlib4/pull/40791"
+    relationship: adapts
+    note: "ArithmeticHeights/SUnitTheorem.lean credits the statement and name of Set.unit_finrank_numberField to this Mathlib contribution by vvvv-ops."
+  - id: "https://github.com/rwst/Subspace-Theorems"
+    relationship: adapts
+    note: "Lean 4 library by Ralf Stephan (Apache-2.0). Its import closure of NumberField.finite_setOf_sum_mem_eq_one and NumberField.exists_finset_submodule_of_integer_of_affineProd_le, at commit e345643, is copied into ArithmeticHeights/ and DiophantineApproximation/; four files are changed to build with Mathlib v4.35.0, and comments are corrected in 48 files. Published.lean proves SUnitFiniteness and SchlickeweiSubspace from those two theorems."
   - id: "https://doi.org/10.5281/zenodo.25102049"
     relationship: independent
     note: "Preprint with a Lean 4 library for almost bounded values of the decimal last-digit map in natural density. This library shares that map in base ten but proves statements about the number of distinct blocks along one orbit. It uses no file or theorem of that library."
@@ -342,7 +617,7 @@ related_formalizations:
     note: "Preprint reporting a Lean 4 library on descent and cycles of the last-digit maps in bases four and ten. No file or theorem of it is used here."
 
 status:
-  scope: "All 5 compared statements. Theorem A, its direction (a) and Theorem B with its decimal case assume the two published theorems SUnitFiniteness and SchlickeweiSubspace. Theorem A(b) assumes neither."
+  scope: "All 5 compared statements, with no hypothesis beyond their statements. Theorem A, its direction (a) and Theorem B with its decimal case use the two published theorems SUnitFiniteness and SchlickeweiSubspace, proved in Published.lean from github.com/rwst/Subspace-Theorems (Apache-2.0, commit e345643). Theorem A(b) uses neither."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -358,7 +633,7 @@ automation:
   notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "The direction from (I) to (II) has the finiteness theorem for S-unit equations over the rationals and Schlickewei's p-adic Subspace Theorem for rational linear forms as explicit hypotheses, and so do Theorem A and Theorem B. A graph has vertex and edge types with finitely many elements, and a walk is a list of edges. The integers K and n_0 of condition (II) are not computed. The Lean proof replaces the successive extractions of the written proof by one nonprincipal ultrafilter on the natural numbers."
+  divergences: "A graph has vertex and edge types with finitely many elements, and a walk is a list of edges. The integers K and n_0 of condition (II) are not computed. The Lean proof replaces the successive extractions of the written proof by one nonprincipal ultrafilter on the natural numbers."
 
 review:
   status: unchecked
@@ -369,12 +644,12 @@ alignment:
   namespace: "CycleProductsFactorComplexityAffineWalks"
   theorems:
     - name: "theoremA"
-      informal: "Theorem A. Assuming the two published theorems, conditions (I) and (II) are equivalent for every finite directed multigraph with positive rational slopes, and if (I) fails the walks of part (b) exist."
+      informal: "Theorem A. Conditions (I) and (II) are equivalent for every finite directed multigraph with positive rational slopes, and if (I) fails the walks of part (b) exist."
     - name: "theoremA_a"
-      informal: "Theorem A(a). Assuming the two published theorems, condition (I) implies condition (II)."
+      informal: "Theorem A(a). Condition (I) implies condition (II)."
     - name: "theoremA_b"
       informal: "Theorem A(b). If (I) fails, there are reals A >= 1 and B >= 1 such that for all integers K >= 2 and n >= K some walk of length Kn has positive integer states for the zero translations with x_0 <= 2^(Bn), all states at least 2^n, and at most An factors of length n; so (II) fails for the zero translations, these A and B, and eta = 1."
     - name: "theoremB"
-      informal: "Theorem B. Assuming the two published theorems, for every integer b >= 2 with b = 2 mod 4 and every positive integer x_0, the orbit of x_0 under the last-digit map T_b is eventually periodic or its parity complexity satisfies P(n)/n tending to infinity."
+      informal: "Theorem B. For every integer b >= 2 with b = 2 mod 4 and every positive integer x_0, the orbit of x_0 under the last-digit map T_b is eventually periodic or its parity complexity satisfies P(n)/n tending to infinity."
     - name: "theoremB_decimal"
       informal: "Theorem B for b = 10."

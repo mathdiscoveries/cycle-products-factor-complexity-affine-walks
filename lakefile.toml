@@ -19,3 +19,12 @@ name = "Challenge"
 
 [[lean_lib]]
 name = "Solution"
+
+# Vendored from github.com/rwst/Subspace-Theorems at e345643 (Apache-2.0,
+# Ralf Stephan): the import closure of the two theorems that discharge
+# `SUnitFiniteness` and `SchlickeweiSubspace`. See README.md.
+[[lean_lib]]
+name = "ArithmeticHeights"
+
+[[lean_lib]]
+name = "DiophantineApproximation"

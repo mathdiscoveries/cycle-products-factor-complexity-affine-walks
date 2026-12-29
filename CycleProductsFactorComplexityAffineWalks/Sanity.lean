@@ -15,10 +15,10 @@ Named theorems only, no `sorry`.
 1. Small graphs: one loop of slope `1`, one loop of slope `1/2`, the graph of Example 1.7 of
    the written proof (two loops of slopes `3/2` and `2/3`), one edge between two vertices, and a
    graph with no edges.
-2. For every definition, a test that holds and a test that fails, except the two parameterless
-   propositions `SUnitFiniteness` and `SchlickeweiSubspace`, which state published theorems.
-3. For every stated theorem, a witness for each of its hypotheses. The hypotheses
-   `SUnitFiniteness` and `SchlickeweiSubspace` are published theorems and are left out.
+2. For every definition in `Challenge.lean`, a test that holds and a test that fails.
+3. For every stated theorem, a witness for each of its hypotheses. The two published theorems
+   `SUnitFiniteness` and `SchlickeweiSubspace` are not hypotheses of the stated theorems: they are
+   proved in `Published.lean`.
 -/
 
 @[expose] public section
@@ -298,15 +298,13 @@ theorem parityComplexity_two : parityComplexity 10 2 1 = 2 := by
 
 /-! ## Witnesses for the hypotheses of the stated theorems -/
 
-/-- The hypotheses `SUnitFiniteness` and `SchlickeweiSubspace` are published theorems and are
-left out here. -/
+/-- Theorem A has no hypothesis besides the graph. -/
 theorem theoremA_nonvacuous :
     ∃ (V : Type) (E : Type) (_ : Fintype V) (_ : Fintype E) (_ : DecidableEq E)
       (_ : SlopeGraph V E), True :=
   ⟨Unit, Unit, inferInstance, inferInstance, inferInstance, loopOne, trivial⟩
 
-/-- The hypotheses `SUnitFiniteness` and `SchlickeweiSubspace` are published theorems and are
-left out here. The graph `loopHalf` satisfies condition (I). -/
+/-- The graph `loopHalf` satisfies condition (I). -/
 theorem theoremA_a_nonvacuous :
     ∃ (V : Type) (E : Type) (_ : Fintype V) (_ : Fintype E) (_ : DecidableEq E)
       (G : SlopeGraph V E) (_ : SlopeGraph.CondI G) (_ : E → ℚ) (A B η : ℝ)
@@ -321,14 +319,12 @@ theorem theoremA_b_nonvacuous :
   ⟨Unit, Bool, inferInstance, inferInstance, inferInstance, loopsExample,
     not_condI_loopsExample, trivial⟩
 
-/-- The hypotheses `SUnitFiniteness` and `SchlickeweiSubspace` are published theorems and are
-left out here. -/
+/-- The base `10` and the start `1` satisfy the hypotheses of Theorem B. -/
 theorem theoremB_nonvacuous :
     ∃ (b x₀ : ℕ) (_ : b % 4 = 2) (_ : 0 < x₀), True :=
   ⟨10, 1, by decide, Nat.one_pos, trivial⟩
 
-/-- The hypotheses `SUnitFiniteness` and `SchlickeweiSubspace` are published theorems and are
-left out here. -/
+/-- The start `1` satisfies the hypothesis of Theorem B for `T_10`. -/
 theorem theoremB_decimal_nonvacuous : ∃ (x₀ : ℕ) (_ : 0 < x₀), True :=
   ⟨1, Nat.one_pos, trivial⟩
 

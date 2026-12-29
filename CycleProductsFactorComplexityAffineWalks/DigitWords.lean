@@ -5,8 +5,7 @@ Authors: Tyler B. Hughes
 -/
 module
 
-public import CycleProductsFactorComplexityAffineWalks.Forward
-public import CycleProductsFactorComplexityAffineWalks.LastDigit
+public import CycleProductsFactorComplexityAffineWalks.Main
 
 /-!
 # Further results on the last-digit maps (Sections 11.2 and 11.3)
@@ -19,7 +18,7 @@ Results of Section 11 of the written proof that stand beside Theorem B.
 * Example 11.3: every orbit of `T_2` with a positive start reaches `1`.
 * Remark 11.5, for `4 ∣ b`: odd states are followed only by odd states, the parity word of a
   positive start is `0^j 1^∞`, and `P(n) ≤ n + 1`.
-* Proposition 11.6, for every even `b ≥ 2` and given the two published theorems: if the orbit of a
+* Proposition 11.6, for every even `b ≥ 2`: if the orbit of a
   positive integer is not eventually periodic, the number `P_b(n)` of digit words of length `n`
   satisfies `P_b(n)/n → ∞`.
 * For `b ≡ 2 (mod 4)`: `P(n) ≤ P_b(n) ≤ (b / 2) P(n)`, so `P(n)/n → ∞` exactly when
@@ -247,17 +246,16 @@ theorem factorCount_orbitWalk_le_digitComplexity (hb0 : 0 < b) (x₀ y L n : ℕ
     _ = digitComplexity b x₀ n := by
         rw [digitComplexity, Set.ncard_eq_toFinset_card _ hfin]
 
-/-- **Proposition 11.6**, given the two published theorems `SUnitFiniteness` and
-`SchlickeweiSubspace`: for every even `b ≥ 2` and every positive integer `x₀` whose `T_b`-orbit is
+/-- **Proposition 11.6**. For every even `b ≥ 2` and every positive integer `x₀` whose `T_b`-orbit is
 not eventually periodic, the number `P_b(n)` of distinct digit words of length `n` satisfies
 `P_b(n)/n → ∞`. -/
-theorem digitComplexity_tendsto (hSU : SUnitFiniteness) (hST : SchlickeweiSubspace)
+theorem digitComplexity_tendsto
     (hb : b % 2 = 0) (hb0 : 0 < b) {x₀ : ℕ} (hx : 0 < x₀)
     (hnp : ¬ ∃ t t' : ℕ, t < t' ∧ (lastDigitMap b)^[t] x₀ = (lastDigitMap b)^[t'] x₀) :
     Tendsto (fun n : ℕ => (digitComplexity b x₀ n : ℝ) / (n : ℝ)) atTop atTop :=
   (tendsto_of_condII hb hb0 hx (digitLoops b) (fun _ => rfl)
     (fun y L => List.isChain_iff_getElem.2 fun _ _ => rfl)
-    ((digitLoops b).condII_of_condI hSU hST (condI_of_digitSlope _ fun _ => rfl)) _ one_pos
+    (theoremA_a (digitLoops b) (condI_of_digitSlope _ fun _ => rfl)) _ one_pos
     fun y L n => by simpa using factorCount_orbitWalk_le_digitComplexity hb0 x₀ y L n).resolve_left
     hnp
 
