@@ -3,8 +3,8 @@ Copyright (c) 2026 Ralf Stephan. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Ralf Stephan
 Adapted from https://github.com/rwst/Subspace-Theorems, commit e345643
-Notice of modifications: this copy adds these header lines and changes nothing else.
 -/
+-- Changed from github.com/rwst/Subspace-Theorems at e345643: this copy corrects comments.
 module
 
 public import DiophantineApproximation.SubspaceHeightBounds
@@ -18,9 +18,9 @@ every subfamily of at most `n + 1` of them is linearly independent (Bombieri–G
 place by a family in general position *of any size*, and its proof is one local observation,
 which is what this file proves:
 
-> at every point `y ≠ 0`, some `n + 1` of the forms are linearly independent and their local
-> factor is at most a constant — depending on the family and not on `y` — times the local factor
-> of the whole family.
+> at every point `y ≠ 0`, one can choose `n + 1` independent forms, using coordinate forms to
+> complete a short family, and their local factor is at most a constant — depending on the family
+> and not on `y` — times the local factor of the whole family.
 
 There are two cases and they pull in opposite directions. If the family has at least `n + 1`
 members, keep the `n + 1` *smallest* values: general position makes them a basis, and a basis
@@ -61,7 +61,7 @@ at least `‖y‖` over a constant, and every discarded value is at least that. 
 on the chosen subset, of which there are finitely many.
 
 ⚠ **The two cases cannot be merged by extending the family once and for all.** The family
-extended by the coordinate forms is *not* in general position — a member of it may already be a
+extended by the coordinate forms need not be in general position — a member of it may already be a
 coordinate form — so the `n + 1` smallest of the extended family need not be independent. The
 extension is used in the small case only, where Steinitz keeps it a basis.
 
@@ -249,8 +249,9 @@ point `y ≠ 0` some `#ι` of the forms — read off an index map into the famil
 coordinate forms — are linearly independent and have local factor at most `C` times the local
 factor of the whole family.
 
-The constant does not depend on `y`, and the index map ranges over a finite type; that is what
-lets the global argument split the solutions into finitely many classes. -/
+The constant does not depend on `y`; when `κ` is finite as in the global application, the index
+map ranges over a finite type, and that is what lets the global argument split the solutions
+into finitely many classes. -/
 theorem exists_one_le_forall_exists_index_prod_le [Fintype ι] [Nonempty ι]
     (W : AbsoluteValue F ℝ) (B : Finset κ) (M : κ → Dual F (ι → F))
     (hgp : IsGeneralPosition F B M) :

@@ -5,7 +5,7 @@
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "title": "Integer cycle products decide superlinear factor complexity of affine walks on finite directed graphs with positive rational slopes",
+  "title": "Cycle products and factor complexity of affine walks",
   "description": "Let G be a finite directed multigraph whose edges carry positive rational slopes. Condition (I) says that no strongly connected component contains a nonempty multiset of simple cycles whose product of slopes is an integer. Condition (II) asks, for all rational translations, A>0, B>=1, 0<eta<=1, for some integer K>=2 such that for all large n every length-Kn walk with affine states |x_0|<=2^(Bn), |x_i|>=2^(eta*n), den(x_i)<=2^(Bn) has more than An distinct length-n factors. Theorem A states that (I) and (II) are equivalent. If (I) fails, explicit walks with integer states have at most An factors. Theorem B: for integers b>=2, b=2 mod 4, including 10, every positive integer orbit of the last-digit map T_b is eventually periodic or has parity complexity P(n) with P(n)/n -> infinity. Lean proves 5 of 5 compared statements. The direction from (I) to (II), and with it Theorem B, uses the S-unit equation theorem and Schlickewei's p-adic Subspace Theorem, proved in Lean by Ralf Stephan's Subspace-Theorems library, included here. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/cycle-products-factor-complexity-affine-walks",
   "upload_type": "software",
   "access_right": "open",
@@ -339,6 +339,11 @@
       "identifier": "10.1017/S144678870003336X",
       "relation": "references",
       "scheme": "doi"
+    },
+    {
+      "identifier": "https://doi.org/10.4007/annals.2007.165.547",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ],
   "notes": "Unrefereed. Generated and checked by AI systems."

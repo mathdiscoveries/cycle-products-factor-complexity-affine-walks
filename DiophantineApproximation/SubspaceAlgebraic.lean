@@ -3,8 +3,8 @@ Copyright (c) 2026 Ralf Stephan. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Ralf Stephan
 Adapted from https://github.com/rwst/Subspace-Theorems, commit e345643
-Notice of modifications: this copy adds these header lines and changes nothing else.
 -/
+-- Changed from github.com/rwst/Subspace-Theorems at e345643: this copy corrects comments.
 module
 
 public import DiophantineApproximation.ExtensionApproxProd
@@ -19,7 +19,7 @@ import Mathlib.FieldTheory.Normal.Closure
 /-!
 # The Subspace Theorem, with algebraic coefficients
 
-For number fields `K ⊆ F`, finite sets `Sinf` of infinite and `Sfin` of finite places of `K`,
+Assume at least two coordinates. For number fields `K ⊆ F`, finite sets `Sinf` of infinite and `Sfin` of finite places of `K`,
 an absolute value `w v` of `F` over each of them, forms `L v i : Module.Dual F (Fⁱ)` linearly
 independent over `F`, and `ε > 0`, the points `x ≠ 0` of **`Kⁱ`** with
 

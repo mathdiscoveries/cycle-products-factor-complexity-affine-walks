@@ -3,8 +3,8 @@ Copyright (c) 2026 Ralf Stephan. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Ralf Stephan
 Adapted from https://github.com/rwst/Subspace-Theorems, commit e345643
-Notice of modifications: this copy adds these header lines and changes nothing else.
 -/
+-- Changed from github.com/rwst/Subspace-Theorems at e345643: this copy corrects comments.
 module
 
 public import DiophantineApproximation.SubspaceAlgebraic
@@ -15,7 +15,7 @@ public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 /-!
 # One linear form with algebraic coefficients: the exceptional subspaces
 
-**Layer 7.1, the Subspace Theorem step** (Bombieri–Gubler, Theorem 7.3.2). Let
+**Layer 7.1, the Subspace Theorem step** (Bombieri–Gubler, Theorem 7.3.2). Let `n ≥ 1` and let
 `α 0, …, α n` be complex algebraic numbers, not all zero, and let `ε > 0`. This file proves that
 the integer points `x` of `ℤⁿ⁺¹` with
 

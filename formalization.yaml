@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Integer cycle products decide superlinear factor complexity of affine walks on finite directed graphs with positive rational slopes"
+  name: "Cycle products and factor complexity of affine walks"
   description: "Let G be a finite directed multigraph whose edges carry positive rational slopes. Condition (I) says that no strongly connected component contains a nonempty multiset of simple cycles whose product of slopes is an integer. Condition (II) asks, for all rational translations, A>0, B>=1, 0<eta<=1, for some integer K>=2 such that for all large n every length-Kn walk with affine states |x_0|<=2^(Bn), |x_i|>=2^(eta*n), den(x_i)<=2^(Bn) has more than An distinct length-n factors. Theorem A states that (I) and (II) are equivalent. If (I) fails, explicit walks with integer states have at most An factors. Theorem B: for integers b>=2, b=2 mod 4, including 10, every positive integer orbit of the last-digit map T_b is eventually periodic or has parity complexity P(n) with P(n)/n -> infinity. Lean proves 5 of 5 compared statements. The direction from (I) to (II), and with it Theorem B, uses the S-unit equation theorem and Schlickewei's p-adic Subspace Theorem, proved in Lean by Ralf Stephan's Subspace-Theorems library, included here. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/cycle-products-factor-complexity-affine-walks"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["11D61", "68R15", "11J87", "37B10"]
 
 sources:
-  - title: "Integer cycle products decide superlinear factor complexity of affine walks on finite directed graphs with positive rational slopes"
+  - title: "Cycle products and factor complexity of affine walks"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25642467"
@@ -145,14 +145,14 @@ sources:
     location: "rStation Paper 173, version 1 (2026), Theorem (finite descent or local complexity) and Corollary"
     relationship: background
     author_endorsement: n/a
-    note: "The closest earlier result found: the case of the shortcut Collatz map, one vertex with loops of slopes 1/2 and 3/2, at one length n for each rational start."
+    note: "The closest earlier result found: the case of the shortcut Collatz map, one vertex with loops of slopes 1/2 and 3/2, at the logarithmic length for sufficiently large signed rational starts with the stated odd denominator bound."
   - title: "On the complexity of algebraic numbers I. Expansions in integer bases"
     authors:
       - "Boris Adamczewski"
       - "Yann Bugeaud"
-    id: "https://annals.math.princeton.edu/wp-content/uploads/annals-v165-n2-p04.pdf"
+    id: "https://doi.org/10.4007/annals.2007.165.547"
     type: paper
-    location: "Theorem 1; Annals of Mathematics 165 (2007), 547-565"
+    location: "Theorem 1; Annals of Mathematics 165 (2007), 547-565, doi:10.4007/annals.2007.165.547"
     relationship: adapts
     author_endorsement: n/a
     note: "The vendored Real.exists_finset_submodule_of_repetition treats the three forms in the Subspace Theorem step of Section 4. Superlinear complexity of the digits of an irrational algebraic number, from the Subspace Theorem. The proof of Theorem A(a) also rests on the Subspace Theorem."
@@ -183,7 +183,7 @@ sources:
     location: "Zenodo (2026)"
     relationship: background
     author_endorsement: n/a
-    note: "Corollary 9.3: the linear lower bound of Dubickas for parity words of rational starts, which excludes Sturmian words."
+    note: "Corollary 9.3: the Dubickas lower bound for parity words of rational 2-adic starts when the words are not eventually periodic, ruling out Sturmian words."
   - title: "Beyond Sturmian Words in the 3x+1 Periodicity Conjecture: A Periodic-Approximation and Arithmetic-Height Bridge"
     authors:
       - "Elias De Jesus"
@@ -192,7 +192,7 @@ sources:
     location: "Zenodo (2026)"
     relationship: background
     author_endorsement: n/a
-    note: "Theorem 17.2 and Corollary 17.3: an inequality between drift and complexity for rational starts of the 3x+1 map."
+    note: "Theorem 17.2 and Corollary 17.3: an inequality between drift and complexity for rational starts of the 3x+1 map with parity word not eventually periodic."
   - title: "A DRIFT-SENSITIVE COMPLEXITY BOUND FOR RATIONAL POINTS OF THE 3x + 1 CONJUGACY MAP"
     authors:
       - "Elias De Jesus"
@@ -201,7 +201,7 @@ sources:
     location: "Zenodo (2026)"
     relationship: background
     author_endorsement: n/a
-    note: "Theorem 9 and Corollaries 11 and 12: a lower bound by the drift for rational starts of the 3x+1 map, superlinear at zero drift."
+    note: "Theorem 9 and Corollaries 11 and 12: for rational starts whose parity words are not eventually periodic, a drift-dependent lower bound, superlinear at zero drift."
   - title: "Linear independence of short families of blocks in rational-power steering words"
     authors:
       - "Jingzhi Chen"
@@ -238,7 +238,7 @@ sources:
     location: "Zenodo (2026)"
     relationship: background
     author_endorsement: n/a
-    note: "Corollaries 4.5, 5.7 and 5.11: superlinear complexity for rational and algebraic starts of the 3x+1 map under a condition on the density of ones."
+    note: "Corollaries 4.5, 5.7 and 5.11: for parity words that are not eventually periodic, superlinear complexity for rational starts at critical density and algebraic starts at or below critical uniform upper density, with an unconditional-in-density linear bound in Corollary 5.7."
   - title: "Irrationality of the 3x+1 conjugacy map on codings of irrational rotations"
     authors:
       - "Justin Bondurant-David"
@@ -605,7 +605,7 @@ related_formalizations:
     note: "ArithmeticHeights/SUnitTheorem.lean credits the statement and name of Set.unit_finrank_numberField to this Mathlib contribution by vvvv-ops."
   - id: "https://github.com/rwst/Subspace-Theorems"
     relationship: adapts
-    note: "Lean 4 library by Ralf Stephan (Apache-2.0). Its import closure of NumberField.finite_setOf_sum_mem_eq_one and NumberField.exists_finset_submodule_of_integer_of_affineProd_le, at commit e345643, is copied into ArithmeticHeights/ and DiophantineApproximation/; four files are changed to build with Mathlib v4.35.0, and comments are corrected in 48 files. Published.lean proves SUnitFiniteness and SchlickeweiSubspace from those two theorems."
+    note: "Lean 4 library by Ralf Stephan (Apache-2.0). Its import closure of NumberField.finite_setOf_sum_mem_eq_one and NumberField.exists_finset_submodule_of_integer_of_affineProd_le, at commit e345643, is copied into ArithmeticHeights/ and DiophantineApproximation/; four files are changed to build with Mathlib v4.35.0, and comments are corrected in 52 files. Published.lean proves SUnitFiniteness and SchlickeweiSubspace from those two theorems."
   - id: "https://doi.org/10.5281/zenodo.25102049"
     relationship: independent
     note: "Preprint with a Lean 4 library for almost bounded values of the decimal last-digit map in natural density. This library shares that map in base ten but proves statements about the number of distinct blocks along one orbit. It uses no file or theorem of that library."
@@ -633,7 +633,7 @@ automation:
   notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "A graph has vertex and edge types with finitely many elements, and a walk is a list of edges. The integers K and n_0 of condition (II) are not computed. The Lean proof replaces the successive extractions of the written proof by one nonprincipal ultrafilter on the natural numbers."
+  divergences: "A graph has vertex and edge types with finitely many elements, and a walk is a list of edges. The integers K and n_0 of condition (II) are not computed. In Section 9 of the written proof the successive extractions are replaced by one nonprincipal ultrafilter. The reduction to a component still takes subsequences."
 
 review:
   status: unchecked

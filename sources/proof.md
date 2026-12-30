@@ -95,7 +95,7 @@ Indeed, summing over a simple cycle gives $\lambda\cdot d(C)\ge|C|\ge1$ (then sc
 
 ### 1.4 Examples
 
-**Example 1.7.** One vertex, loops $e,f$ with slopes $3/2$ and $2/3$. In coordinates $(v_2,v_3)$, $d(e)=(1,-1)$, $d(f)=(-1,1)$; the multiset $\{e,f\}$ has product $1$, so (I) fails. With zero translations the walk $efef\cdots$ carries the integer states $2c,3c,2c,\dots$ and has two factors of each length.
+**Example 1.7.** One vertex, loops $e,f$ with slopes $3/2$ and $2/3$. In coordinates $(v_2,v_3)$, $d(e)=(1,-1)$, $d(f)=(-1,1)$; the multiset $\{e,f\}$ has product $1$, so (I) fails. With zero translations the walk $efef\cdots$ carries the integer states $2c,3c,2c,\dots$ and has two factors of each positive length.
 
 **Example 1.8.** One vertex, loops $e,f$ with slopes $15/4$ and $10/3$. Here $d(e)=(2,-1,-1)$ and $d(f)=(-1,1,-1)$ in $(v_2,v_3,v_5)$. No single prime has positive valuation on both loops, but $\lambda=(2,3,0)$ gives $\lambda\cdot d(e)=\lambda\cdot d(f)=1$, and $(4,6,1)$ is a positive integer choice with the same values. So (I) holds: $(15/4)^i(10/3)^j=2^{j-2i}3^{i-j}5^{i+j}$ is an integer only for $i=j=0$. For every walk $W$ of length $L$, $2v_2(M(W))+3v_3(M(W))=L$, so $\max(v_2,v_3)(M(W))\ge L/5$, but which prime carries the growth depends on $W$.
 
@@ -647,7 +647,7 @@ No single prime need work for all cut-offs: (S4) only says that a positive combi
 
 ## 11. The last-digit maps
 
-Throughout this section $b=2m$ with $m\ge1$ odd, so $b\equiv2\pmod4$.
+Unless otherwise specified, $b=2m$ with $m\ge1$ odd, so $b\equiv2\pmod4$. Remark 11.5 and Proposition 11.6 change the base assumptions.
 
 ### 11.1 The residue graph
 

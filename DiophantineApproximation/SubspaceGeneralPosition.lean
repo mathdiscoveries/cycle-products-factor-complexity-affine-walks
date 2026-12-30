@@ -3,8 +3,8 @@ Copyright (c) 2026 Ralf Stephan. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Ralf Stephan
 Adapted from https://github.com/rwst/Subspace-Theorems, commit e345643
-Notice of modifications: this copy adds these header lines and changes nothing else.
 -/
+-- Changed from github.com/rwst/Subspace-Theorems at e345643: this copy corrects comments.
 module
 
 public import DiophantineApproximation.SubspaceAlgebraic
@@ -19,8 +19,9 @@ import DiophantineApproximation.SubspaceReduction
 
 **Layer 6.5.** For a number field `K`, finite sets `Sinf` of infinite and `Sfin` of finite places,
 an absolute value `w v` of a finite extension `F` over each of them, and at every one of them a
-family of linear forms `L v k : Module.Dual F (Fⁱ)`, `k ∈ B v`, **in general position** — every
-`#ι` of them linearly independent — the points `x ≠ 0` of `Kⁱ` with
+family of linear forms `L v k : Module.Dual F (Fⁱ)`, `k ∈ B v`, **in general position** — every subfamily
+of size at most `#ι` linearly independent — assume `#ι ≥ 2` and `ε > 0`. Then the points `x ≠ 0`
+of `Kⁱ` with
 
 ```text
 ∏_{v ∈ S} (∏_{k ∈ B v} ‖L_{v,k} x‖_v / ‖x‖_v) ^ mult v ≤ H(x) ^ (-#ι - ε)
@@ -32,7 +33,8 @@ members, where general position is linear independence and the two products are 
 
 This is Vojta's strengthening, Bombieri–Gubler's Theorem 7.2.9, and it is Layer 6.3 plus one
 local observation and one partition. The observation is `GeneralPosition.lean`: at every point,
-some `#ι` of the forms at `v` are independent and their local factor is at most a constant times
+one can select `#ι` independent forms at `v` from the given family supplemented if necessary by
+coordinate forms, and their local factor is at most a constant times
 the local factor of the whole family. The partition is here: the chosen system at `v` is an index
 map `ι → κ ⊕ ι`, of which there are finitely many, so finitely many systems of `#ι` independent
 forms cover every solution, 6.3 applies to each, and the constant is absorbed by halving `ε` —

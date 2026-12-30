@@ -3,10 +3,18 @@
   "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
+      "path": ".zenodo.json",
+      "source_sha256": "10a9bf43af6234428e0312677d98b56545550d3afe66a6bd6532c52d9c478ca9",
+      "source_lines": 340,
+      "reader_sha256": "8c12810c7ccd0fb74416290383745dc32b424db7fbf6cf15efe3d0719d640c11",
+      "reader_lines": 350,
+      "summary": "standalone reader metadata export"
+    },
+    {
       "path": "CITATION.cff",
-      "source_sha256": "cb6e31cd02e188b697cd9095cb4f1c28071a50b63c3dbe26c98a2a276283485f",
+      "source_sha256": "ad7634eea3dae9e38286117592bcff81b3497f83fdeb2767487951f679e3ecd6",
       "source_lines": 10,
-      "reader_sha256": "d5570a15f50b0fd0be044f04d5d327d3a66f288206bd3957b895f6cb42a1807a",
+      "reader_sha256": "ed9e6489c30031774dcad225f84c4b7ce0f44ba158e205ecd61a3d3214849bff",
       "reader_lines": 11,
       "summary": "standalone reader metadata export"
     },
@@ -259,25 +267,253 @@
     },
     {
       "path": "CycleProductsFactorComplexityAffineWalks/receipt.json",
-      "source_sha256": "c1c24015b681fd82acbf51b399190aaae7edabc940d8aefb2f34b5cbf58c12ef",
-      "source_lines": 9189,
-      "reader_sha256": "f7efd40fe3d889d6eda43c1ed99bd007e7a5ee1976c7027d0d2ff2e387c23965",
-      "reader_lines": 8776,
+      "source_sha256": "e1db90cec1238b6eb333f56fc7c47a16ee8153a4710ef4145f24ae74f0bddcaf",
+      "source_lines": 9206,
+      "reader_sha256": "7d7e9c61ce645aa82a134222cdbef876946ba35e9b3a041b495742b1ac3b09a2",
+      "reader_lines": 8777,
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "DiophantineApproximation/GeneralPosition.lean",
+      "source_sha256": "31cbc611e1e6202b88d8f998fea4cceb9386a9a1339b3bbf0e75c06ef79cb481",
+      "source_lines": 338,
+      "reader_sha256": "31cbc611e1e6202b88d8f998fea4cceb9386a9a1339b3bbf0e75c06ef79cb481",
+      "reader_lines": 338,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "2d93b3f72697d9394ab23b56dbf092e261e2f4fa70b89bb0d0542d44ecf171b0",
+      "dossier_code_sha256": "3292a7a75ae817436abfd58f01759723f776c55404f2b9e2e483131d210c37c9",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "DiophantineApproximation/LinearFormSubspaces.lean",
+      "source_sha256": "dff9c6ee53232f38827bb3c4049b3895808317437b036a08a89e4a6ee5f0ffed",
+      "source_lines": 318,
+      "reader_sha256": "dff9c6ee53232f38827bb3c4049b3895808317437b036a08a89e4a6ee5f0ffed",
+      "reader_lines": 318,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "5df2a27d092150342cb02b2d68a6a89c3d359ac02074be0def6cd637e7b283d8",
+      "dossier_code_sha256": "05fb2ba86e4d9350276d21f7ddc82b1eb4092b4be80ba0a8c486187de830f717",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          138,
+          false,
+          "decl_doc"
+        ],
+        [
+          170,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "DiophantineApproximation/SubspaceAlgebraic.lean",
+      "source_sha256": "81ba4774fb855ec63b6159cd6d15394bad871797f547f8ba75e42ed989c5acce",
+      "source_lines": 296,
+      "reader_sha256": "81ba4774fb855ec63b6159cd6d15394bad871797f547f8ba75e42ed989c5acce",
+      "reader_lines": 296,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "f5c56e9f72d8fc28087c6ed8aa06bd30627157abede403678a94d850f7ff9c6c",
+      "dossier_code_sha256": "553f7fd4727cac634bc47179739b804fb3a8ab145436bf5eca07e48970320147",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          153,
+          false,
+          "decl_doc"
+        ],
+        [
+          172,
+          false,
+          "mod_doc"
+        ],
+        [
+          172,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "DiophantineApproximation/SubspaceGeneralPosition.lean",
+      "source_sha256": "a5286e309e0c6b29f877699d7e396e961a7ed4422364e47e04046b67dbe80dcc",
+      "source_lines": 395,
+      "reader_sha256": "a5286e309e0c6b29f877699d7e396e961a7ed4422364e47e04046b67dbe80dcc",
+      "reader_lines": 395,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "482209b75260380a54225d1aed607747b8f1b4a2cf9a64abaa14cea0ced82a14",
+      "dossier_code_sha256": "53d353d9080ce7fcd480615e099d844b46d6f0437d93e80659aedf9c731f33f5",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          216,
+          false,
+          "decl_doc"
+        ],
+        [
+          222,
+          false,
+          "decl_doc"
+        ],
+        [
+          239,
+          false,
+          "mod_doc"
+        ],
+        [
+          240,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "README.md",
-      "source_sha256": "fda3e9d711d0232d4965df9f86b588f84fddd7c7deaf0f3da5f27e4612d1d43c",
+      "source_sha256": "9feb36f6bed8ec65ec883022f75fb320dbfbd6e735e205a205cfc5577ca30407",
       "source_lines": 200,
-      "reader_sha256": "891820dff312c0e9b9687dba7aee41a276611ee747767064fdaad691032013b4",
+      "reader_sha256": "c7700b48b3445d4180dfee3dd028eacaefb39df80400f3f8eaac1e75bcd3aca1",
       "reader_lines": 202,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "d074b331e248f1b748bb59bba256967e2dad3ed320c32ba6bff9179a8989244d",
+      "source_sha256": "a3cc380ea75a4980cc03b958fc40ed6c67094082d14f682305f7f6a254206baf",
       "source_lines": 655,
-      "reader_sha256": "c1e8fa6976f5dc98c6821151c1a5c86e10ae3cf40e4f4b26038b9918c395935c",
+      "reader_sha256": "84fa4ccf9cbae0496cbfde8e687a056e348695ef0fb57c879d1bbdb5ba3a3dc1",
       "reader_lines": 655,
       "summary": "standalone reader metadata export"
     },
@@ -291,9 +527,9 @@
     },
     {
       "path": "sources/proof.md",
-      "source_sha256": "47515322e7438aef199109ccdbae8024732f01aee1b79f6883d6b61c061c44f3",
+      "source_sha256": "704f3efcb47f75377d0e26042d36999fb91ef092475fc0585f9966ab35b38502",
       "source_lines": 740,
-      "reader_sha256": "84ba569e49160bd8d6fcc95efc5b2a5d0c62e7d9419fbcc779201a038a0c9dcd",
+      "reader_sha256": "57d4f87fa20526583918b396c39ff579404cfbb41a73a67fd7d3d1e999677c89",
       "reader_lines": 742,
       "summary": "standalone reader metadata export"
     }
